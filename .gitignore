@@ -3,6 +3,9 @@
 __pycache__/
 *.py[cod]
 /game/
+/adaptive/game/
+/adaptive/.local/
+/adaptive/artifacts/
 /.local/
 /.langgraph_api/
 /artifacts/

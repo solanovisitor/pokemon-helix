@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Helix · NOA coach</title>
+<style>
+body{font:17px system-ui;background:#fbfaf4;color:#203b39;max-width:1000px;margin:40px auto;padding:20px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #203b39}h1{font-size:32px}small,.muted{color:#637371}article{padding:24px;background:white;border:1px solid #dce5df;border-radius:12px;margin:24px 0}h2{font-size:22px}button,select{font:inherit;padding:8px 16px;background:#e2eeeb;border:1px solid #bed1cb;border-radius:6px}li{margin:12px 0}#source{color:#675288}#advice{font-size:24px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:20px 0}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #e2e9e5;vertical-align:top}th{font-weight:600}td small{display:block;white-space:nowrap}details{font-size:14px;margin:14px 0}summary{cursor:pointer}#seeds{overflow-wrap:anywhere}label{display:block;margin:16px 0 8px}#tutorial{max-width:850px;line-height:1.5}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #715695;outline-offset:3px}[hidden]{display:none}
+</style>
+<header><div><small>POKÉMON HELIX · NOA</small><h1 id="title">Battle coach</h1></div><button id="lang">Português</button></header>
+<p id="intro">Choose in the game. You can ignore this suggestion.</p>
+<p id="tutorial" class="muted"></p>
+<article><small id="source"></small><p id="advice">Waiting for a move menu…</p><p id="why"></p></article>
+<h2 id="actionsTitle">Legal moves</h2><ul id="actions"></ul>
+<article>
+  <h2 id="forecastTitle">Conditional turn forecast</h2>
+  <p id="forecast"></p>
+  <div id="forecastPanel" hidden>
+    <label id="moveLabel" for="forecastMove">Your move to compare</label><select id="forecastMove"></select>
+    <p id="sampleNote" class="muted"></p>
+    <div class="scroll"><table><thead><tr id="forecastHead"></tr></thead><tbody id="forecastRows"></tbody></table></div>
+    <p id="rangeNote" class="muted"></p>
+    <details><summary id="seedTitle">Simulation seeds and sample sizes</summary><div id="seeds"></div></details>
+    <p id="policyNote" class="muted"></p>
+  </div>
+</article>
+<article>
+<h2 id="replayTitle">After-duel practice</h2><small id="replaySource"></small>
+<p id="replayAdvice">No verified comparison available yet.</p><p id="replayAccess" hidden></p>
+<button id="replayDetails" hidden>How to practice</button>
+<label id="lessonLabel" for="lessonChoice" hidden>Verified lesson</label><select id="lessonChoice" hidden></select>
+<button id="armExercise" hidden>Select exercise</button><p id="exerciseFeedback"></p>
+</article>
+<script>
+let pt=false,lastState=null,selectedMove=null,forecastState=null,replayIdentity=null;
+const $=id=>document.getElementById(id), say=(en,br)=>pt?br:en;
+const moveNames={33:['Tackle','Investida'],45:['Growl','Rosnar'],55:['Water Gun',"Jato d'água"],93:['Confusion','Confusão'],106:['Harden','Endurecer'],129:['Swift','Estrelas']};
+function text(id,en,br){$(id).textContent=say(en,br)}
+$('lang').onclick=()=>{pt=!pt;$('lang').textContent=pt?'English':'Português';document.documentElement.lang=pt?'pt-BR':'en';if(lastState)render(lastState)};
+$('armExercise').onclick=async()=>{try{const r=await fetch('/exercise',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({csrf:lastState.csrf,candidate_id:$('lessonChoice').value})});if(!r.ok)throw Error();await r.json();update()}catch{text('exerciseFeedback','Selection unavailable. Refresh and try again.','Seleção indisponível. Atualize e tente novamente.')}};
+$('replayDetails').onclick=()=>{$('replayAccess').hidden=!$('replayAccess').hidden};
+$('forecastMove').onchange=()=>{selectedMove=$('forecastMove').value;if(lastState)renderForecast(lastState)};
+function unavailable(){ $('forecastPanel').hidden=true; $('forecastRows').replaceChildren(); $('seeds').replaceChildren(); text('forecast','Unavailable: no matching engine sample for this state. Continue normally.','Indisponível: sem amostra do motor para este estado. Continue normalmente.') }
+function renderForecast(s){
+  unavailable();
+  if(!s.available||!s.forecast?.available)return;
+  const all=s.forecast.conditions,ids=[...new Set(all.map(c=>c.action_id))];
+  if(forecastState!==s.snapshot.state_hash){forecastState=s.snapshot.state_hash;selectedMove=null}
+  if(!ids.includes(selectedMove))selectedMove=ids.includes(s.result?.selected_id)?s.result.selected_id:ids[0];
+  if(!selectedMove)return;
+  $('forecastMove').replaceChildren();
+  for(const id of ids){let c=all.find(c=>c.action_id===id),option=document.createElement('option');option.value=id;option.textContent=pt?c.action_name_pt:c.action_name_en;option.selected=id===selectedMove;$('forecastMove').append(option)}
+  const conditions=all.filter(c=>c.action_id===selectedMove);
+  $('forecastPanel').hidden=false;
+  text('forecast','Samples from the same ROM, matching this state and its legal moves. Each row assumes a specific opposing move.','Amostras da mesma ROM, correspondentes a este estado e aos golpes disponíveis. Cada linha supõe um golpe adversário.');
+  text('moveLabel','Your move to compare','Seu golpe para comparar');
+  text('sampleNote','Observed sample frequencies, not exact probabilities or a battle win forecast. Small samples have wide uncertainty. No opposing-move likelihood is assumed.','Frequências observadas nas amostras, não probabilidades exatas nem previsão de vitória na batalha. Amostras pequenas têm grande incerteza. Nenhuma chance de escolha adversária é presumida.');
+  text('rangeNote','Intervals show marginal 95% sampling uncertainty. HP ranges include only observed samples; other rolls may differ.','Os intervalos mostram a incerteza amostral marginal de 95%. As faixas de PV abrangem apenas as amostras observadas; outros sorteios podem diferir.');
+  text('seedTitle','Simulation seeds and sample sizes','Seeds da simulação e tamanhos das amostras');
+  text('policyNote','The current suggestion uses its separate legal-move policy. These conditional samples do not automatically select your move.','A sugestão atual usa sua política separada de golpes disponíveis. Estas amostras condicionais não escolhem automaticamente seu golpe.');
+  $('forecastHead').replaceChildren();
+  for(const label of [say('If REVA uses…','Se REVA usar…'),say('REVA faints','REVA desmaia'),say('You faint','Você desmaia'),say('Both faint','Ambos desmaiam'),say('Neither faints','Nenhum desmaia'),say('HP after turn','PV após o turno')]){let th=document.createElement('th');th.scope='col';th.textContent=label;$('forecastHead').append(th)}
+  for(const c of conditions){
+    let row=document.createElement('tr'),name=document.createElement('td');name.textContent=pt?c.opponent_name_pt:c.opponent_name_en;let n=document.createElement('small');n.textContent=`n = ${c.sample_size}`;name.append(n);row.append(name);
+    for(const key of ['opponent_faints','self_faints','both_faint','neither']){let value=c.outcomes[key],td=document.createElement('td');td.textContent=`${(100*value.frequency).toFixed(1)}% · ${value.count}/${c.sample_size}`;let interval=document.createElement('small');interval.textContent=`95%: ${(100*value.marginal_wilson_95[0]).toFixed(1)}–${(100*value.marginal_wilson_95[1]).toFixed(1)}%`;td.append(interval);row.append(td)}
+    let hp=document.createElement('td'),range=c.hp_after_observed_range;hp.textContent=`${say('You','Você')}: ${range.self.join('–')} · REVA: ${range.opponent.join('–')}`;row.append(hp);$('forecastRows').append(row);
+    let seed=document.createElement('p');seed.textContent=`${pt?c.opponent_name_pt:c.opponent_name_en}: n=${c.sample_size}; ${c.seeds.join(', ')}`;$('seeds').append(seed)
+  }
+}
+function renderReplay(s){
+ text('replayTitle','After-duel practice','Treino após o duelo');
+ text('replayDetails','How to practice','Como praticar');
+ const replay=s.replay;
+ $('replayDetails').hidden=!replay?.available;
+ for(const id of ['lessonLabel','lessonChoice','armExercise'])$(id).hidden=!replay?.available||!s.exercise_transport;
+ text('lessonLabel','Verified event and exercise','Evento e exercício verificados');
+ text('armExercise','Select exercise for NOA','Selecionar exercício para NOA');
+ const old=$('lessonChoice').value;$('lessonChoice').replaceChildren();
+ for(const c of replay?.choices||[]){const o=document.createElement('option');o.value=c.id;o.textContent=pt?c.explanation_pt:c.explanation_en;o.selected=c.id===(old||replay.selected_id);$('lessonChoice').append(o)}
+ const selection=replay?.exercise_selection;
+ if(selection?.feedback){
+ const r=selection.feedback.result;
+ $('exerciseFeedback').textContent=(r==='requested_move_chosen'?say('Recorded: you chose the requested move.','Registrado: você escolheu o golpe pedido.'):r==='different_move_chosen'?say('Recorded: you chose a different move.','Registrado: você escolheu outro golpe.'):say('Recorded: no first-turn choice was observed.','Registrado: nenhuma escolha do primeiro turno foi observada.'))+' '+say('This checks your decision, not a promised battle outcome.','Isso verifica sua decisão, não uma promessa de resultado na batalha.');
+ }else if(selection?.phase==='reselect_required'||selection?.phase==='retained_receipt_only'){
+ text('exerciseFeedback','The game context changed. Finish any ongoing practice or return to NOA, then select the lesson again.','O contexto do jogo mudou. Termine um treino em andamento ou volte a NOA e selecione a lição novamente.');
+ }else if(selection?.phase==='offered'&&!replay.exercise_native_ready){
+ text('exerciseFeedback','Waiting for the current game context. Finish any ongoing practice or return to NOA.','Aguardando o contexto atual do jogo. Termine um treino em andamento ou volte a NOA.');
+ }else if(selection){text('exerciseFeedback','Selected. Talk to NOA, choose Practice → Replay exercise, read the first-turn goal and confirm in the game. This is a new battle, not the recorded state.','Selecionado. Fale com NOA, escolha Treino → Exercício replay, leia a meta do primeiro turno e confirme no jogo. É uma batalha nova, não o estado gravado.')}
+ else $('exerciseFeedback').textContent='';
+ const key=replay?.available?replay.exercise_id+replay.explanation_en:null;
+ if(key!==replayIdentity){replayIdentity=key;$('replayAccess').hidden=true}
+ if(!replay?.available){text('replayAdvice','No verified conditional comparison and installed exercise available yet.','Ainda não há comparação condicional verificada com exercício instalado.');$('replaySource').textContent='';$('replayAccess').textContent='';return}
+ $('replaySource').textContent=replay.source;
+ $('replayAdvice').textContent=pt?replay.explanation_pt:replay.explanation_en;
+ $('replayAccess').textContent=s.exercise_transport?say('Select a verified lesson here. At NOA choose Practice → Replay exercise, read the goal and confirm. Your first duel rewards stay unchanged.','Selecione uma lição verificada aqui. Em NOA escolha Treino → Exercício replay, leia a meta e confirme. As recompensas do primeiro duelo permanecem iguais.'):(pt?replay.manual_access_pt:replay.manual_access_en)+' '+(pt?replay.exercise_name_pt:replay.exercise_name_en);
+}
+function render(s){
+  renderReplay(s);
+  text('title','Battle coach','Conselho de batalha');
+  text('intro','Choose in the game. You can ignore this suggestion.','Escolha no jogo. Você pode ignorar esta sugestão.');
+  text('tutorial','Tutorial rule: NOA openly shares REVA’s move kit, resolved stats, current HP and PP. Its next move and future random rolls remain unknown.','Regra do tutorial: NOA compartilha os golpes, atributos calculados, PV e PP atuais de REVA. O próximo golpe e os sorteios futuros continuam desconhecidos.');
+  text('actionsTitle','Legal moves','Golpes disponíveis');text('forecastTitle','Conditional turn forecast','Previsão condicional do turno');
+  $('actions').replaceChildren();renderForecast(s);
+  if(!s.available){text('advice','Advice unavailable or expired. Continue normally.','Conselho indisponível ou vencido. Continue normalmente.');$('why').textContent='';$('source').textContent='';return}
+  for(let a of s.legal_actions){let li=document.createElement('li');li.textContent=pt?a.explanation_pt:a.explanation_en;$('actions').append(li)}
+  if(s.result){$('source').textContent=`${s.result.source} · ${say('Turn','Turno')} ${s.snapshot.turn+1}`;const selected=s.legal_actions.find(a=>a.id===s.result.selected_id);$('advice').textContent=selected?((pt?selected.facts.name_pt:selected.facts.name_en)||moveNames[selected.facts.move]?.[pt?1:0]||'—'):'—';$('why').textContent=pt?s.result.explanation_pt:s.result.explanation_en}
+  else {text('advice','Considering legal moves…','Comparando os golpes…');$('why').textContent='';$('source').textContent=''}
+}
+async function update(){try{lastState=await(await fetch('/state',{cache:'no-store'})).json();render(lastState)}catch{lastState=null;unavailable();renderReplay({});text('advice','Coach disconnected. Continue normally.','Conselho desconectado. Continue normalmente.');$('why').textContent='';$('source').textContent='';$('actions').replaceChildren()}}
+setInterval(update,200);update();
+</script>
+</html>

@@ -1,0 +1,291 @@
+{
+  "acquisition_policy": "no_new_individuals",
+  "base": {
+    "elf_sha256": "1e335deda999df44f9e206fd9e07098f4bda40bcef1e5244f9059413313e3caa",
+    "rom_sha256": "e686fcb517de2f551dfa14ca2e89baf53fb96f98ea3fef3e280da4f896feceb9"
+  },
+  "contents": [
+    {
+      "content_id": "helix:trial-kits:v1",
+      "definition": {
+        "path": "data/expansions/battle-kits.json",
+        "sha256": "177b42b92ee1b37be474ed908d2db4ace4e33ff9e2c6633c20df184466e32407"
+      },
+      "handler_id": "practice-kits",
+      "handler_version": 1,
+      "references": [],
+      "title": {
+        "en": "TALO and BRISA trials",
+        "pt": "Desafios TALO e BRISA"
+      }
+    }
+  ],
+  "coral": "prepared_blocked",
+  "dependencies": [],
+  "expansion_id": "helix:battle-01-r3",
+  "files": [
+    {
+      "path": "scripts/build-helix-expansion.py",
+      "sha256": "eeedfc98a2a424d94a5254a374d60e5ddf393a39c152a01812170f8b02884325"
+    },
+    {
+      "path": "scripts/build-hack.py",
+      "sha256": "c3894f4a8d9a901502735390e93001cb98daf683a97756edca850270c2efefdc"
+    },
+    {
+      "path": "scripts/build-helix-science.py",
+      "sha256": "1f6ab183ba36cd6f35d6b2f7c75511d4610df1499eb26bc579879309cbb8bba0"
+    },
+    {
+      "path": "scripts/hack_common.py",
+      "sha256": "356e669e064fc5d72a07bb0c9337b87fd6642d9717af614e628ea82482c266d4"
+    },
+    {
+      "path": "scripts/helix_generated_title_assets.py",
+      "sha256": "7db659f12369f03fa3e08ace5aa02d13e54e1e0e62e387fcd3b355f045ad7c83"
+    },
+    {
+      "path": "scripts/helix_title_sprite_assets.py",
+      "sha256": "583c7d9fc166f0f24bc4f279de421852cf542e090c7885b1963ba7592a9ef76f"
+    },
+    {
+      "path": "game_agents/expansion_budget.py",
+      "sha256": "b8b26d55c6675d6b77a4daa5792c44606617e977fe1042c1b6a4df07b8377a0e"
+    },
+    {
+      "path": "game_agents/expansion_pipeline.py",
+      "sha256": "d559edad795ee2ad57383d428a1eb361c2427368f9484b49f6b741cb8a9f43c5"
+    },
+    {
+      "path": "data/expansions/battle-kits.json",
+      "sha256": "177b42b92ee1b37be474ed908d2db4ace4e33ff9e2c6633c20df184466e32407"
+    },
+    {
+      "path": "data/expansions/field-equipment.json",
+      "sha256": "cb1cbeef11469bed973413f1131b13581f0de92d45f9af81b93d4f34be5c88c6"
+    },
+    {
+      "path": "jev/native/helix_decisions.c",
+      "sha256": "52f16b4014f114a93e328a71c7f07f4ed23784e8d0dc55942224672df4e0611e"
+    },
+    {
+      "path": "jev/native/helix_decisions.h",
+      "sha256": "7bf80ab3eb5680273f881a2c102e10e7b3999fe47a698c91f484c325ba2fd5ac"
+    },
+    {
+      "path": "jev/native/helix_exercise.c",
+      "sha256": "c86348889362d4450b4ad43e886db16ccd71258fdee80e470685d0b2cc64c22b"
+    },
+    {
+      "path": "jev/native/helix_exercise.h",
+      "sha256": "c110182019e9372a0de9d33a6834c4161048196fb125de041d6eaca4d7402a6b"
+    },
+    {
+      "path": "jev/native/helix_expedition.c",
+      "sha256": "4fc2a6784c4a3a13d57039f5f51cdeff9248bc96d8f857decb1c13c9dff3eca6"
+    },
+    {
+      "path": "jev/native/helix_expedition.h",
+      "sha256": "7637a863380da5177363569634e8b4aa6eff9a3bc05710814e3f3a839bd9ed86"
+    },
+    {
+      "path": "jev/native/helix_expedition.inc",
+      "sha256": "798f36d53ced711f31e72683218726a9d3a2d98ffa54fb1f5a84cd3ac084d10b"
+    },
+    {
+      "path": "jev/native/helix_field_decisions.c",
+      "sha256": "13b2c41ef8feff37b9bd5e3413eda01ba401c62c16ec4791c31a11d0e18fbbfe"
+    },
+    {
+      "path": "jev/native/helix_field_decisions.h",
+      "sha256": "977dcfa59804c18b694eeb8c63638b4f95e4b66e3ab4d89f30287a2fd057e4af"
+    },
+    {
+      "path": "jev/native/helix_forecast.c",
+      "sha256": "10696abc60cb9f22d70ebc3266274f736f74401e6f329f2b44ed577056b74a81"
+    },
+    {
+      "path": "jev/native/helix_forecast.h",
+      "sha256": "9a4a1d23c832a9636fe1b40fbcf48689fa692433aa61a42d2108e1b14823e062"
+    },
+    {
+      "path": "jev/native/helix_jev_projects.c",
+      "sha256": "47c3012042c18a79193ba1870423fcd9e470a1cf6ece63a4996791536c205867"
+    },
+    {
+      "path": "jev/native/helix_jev_projects.h",
+      "sha256": "11ecb6cd176cf63b6f69c6f8c923969daff05cba63f37d227ad423500a6128ab"
+    },
+    {
+      "path": "jev/native/helix_jev_projects.inc",
+      "sha256": "040a19ab3871e8358a01e9e0db20581d16e143d86d1fb2b870fcda465bd56d42"
+    },
+    {
+      "path": "jev/native/helix_opponent.c",
+      "sha256": "10ea47163a6d8e335c91e4f467e33611b9bb693e4c46bcb56710780c37e4fddb"
+    },
+    {
+      "path": "jev/native/helix_opponent.h",
+      "sha256": "2d8e5a33f9045a66c49206766d215d3ce7671189bb3d06eeb2a1349ff4788f5e"
+    },
+    {
+      "path": "jev/native/helix_practice.c",
+      "sha256": "56dcd877a7d77e289b177bb7f45dd5f69fe8da97e8606c8f615f5164e2bba876"
+    },
+    {
+      "path": "jev/native/helix_practice.h",
+      "sha256": "2f68e0bd8e3dedee30081a74cf6183635f3a8a040068df5376b577647e6f17a7"
+    },
+    {
+      "path": "jev/native/helix_practice.inc",
+      "sha256": "a69be12231d1cc63a1628ee4bed57951b9c25452c848d45b38578f48dd76384d"
+    },
+    {
+      "path": "jev/native/helix_replay.c",
+      "sha256": "9407cb1d0780ef108a606bbb5889e3d490665003e0b581d0daa804698c97a6a8"
+    },
+    {
+      "path": "jev/native/helix_replay.h",
+      "sha256": "4801e429e3f96970b3830ee3a7a3c9a01752ce5a12855cbc07aa445eb782354c"
+    },
+    {
+      "path": "jev/native/helix_tactics.c",
+      "sha256": "cd7248f3acccfcc83222e63b33e5972e7f44ef866a49e8dfaf83495173390292"
+    },
+    {
+      "path": "jev/native/helix_tactics.h",
+      "sha256": "b0c038dff53a05b40bafe7dbb0b68926fe90f22ce282423995facc3c330c5f58"
+    },
+    {
+      "path": "expansion/native/helix_content_expansion.c",
+      "sha256": "8bb5dce119f5f389132a6ab325ce20cf686201cb1cfd22cb5d6b790a6f0e0bf5"
+    },
+    {
+      "path": "expansion/native/helix_content_expansion.h",
+      "sha256": "8e3cbcfa7eb57c7d8695d23960dbc3875fd474a352f60811350e68ab0a0166b2"
+    },
+    {
+      "path": "expansion/native/helix_content_expansion.inc",
+      "sha256": "e21b07d1e85db9c9534e5b40a27efb06f4db05de677bc19d1f76879de62e6cb2"
+    }
+  ],
+  "kind": "battle_kits",
+  "migration": null,
+  "mode": "fixture",
+  "predecessor": null,
+  "provider_requests": 0,
+  "requires": [
+    {
+      "capability_id": "compiled-expansion",
+      "version": 1
+    }
+  ],
+  "reservations": [
+    {
+      "key": "0x8f0",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f1",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f2",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f3",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f4",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f5",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f6",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f7",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f8",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f9",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fa",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fb",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fc",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fd",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fe",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8ff",
+      "namespace": "flag"
+    },
+    {
+      "key": "talo-v1",
+      "namespace": "profile"
+    },
+    {
+      "key": "brisa-v1",
+      "namespace": "profile"
+    },
+    {
+      "key": "trial-kits-v1",
+      "namespace": "quest"
+    },
+    {
+      "key": "trial-kits-v1",
+      "namespace": "receipt"
+    }
+  ],
+  "resources": [
+    {
+      "amount": 50000,
+      "name": "rom_bytes"
+    },
+    {
+      "amount": 2000,
+      "name": "ewram_bytes"
+    },
+    {
+      "amount": 0,
+      "name": "iwram_bytes"
+    },
+    {
+      "amount": 0,
+      "name": "saveblock3_bytes"
+    }
+  ],
+  "runtime_installation": "compiled_only",
+  "save_layout_sha256": "9b3eea0bb633546307147eedab3945b2b9ddcc95f6fdbb82b299264117f4b1d6",
+  "schema_version": 1,
+  "title": {
+    "en": "Two visiting partners",
+    "pt": "Dois parceiros visitantes"
+  },
+  "upstream_revision": "36f5cf6271c382d4dc161ba040dd1dd3bc8b2a7f"
+}

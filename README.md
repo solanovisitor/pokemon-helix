@@ -4,6 +4,10 @@
 
 [Features](docs/features.md) · [Getting started](#getting-started) · [Documentation](docs/README.md) · [Contributing](CONTRIBUTING.md)
 
+**External agents:** [start here](docs/external-agents.md) for the latest exported
+[adaptive gameplay source](adaptive/README.md), reproducible checks and the
+[Charcot Gym presentation proposal](docs/gym-integration.md).
+
 **Pokémon Helix** is an experimental Pokémon Emerald fan game about field
 research, lasting companions and the pursuit of extraordinary lineages.
 Learn the nature of the world, earn the trust of its people, and become a

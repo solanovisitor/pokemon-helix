@@ -14,6 +14,12 @@ fixture identities cannot be used with accepted/local saves. See
 
 ## Maintainer update workflow
 
+The newer adaptive line is exported separately under `adaptive/`; its inventory
+is `adaptive/SOURCE_MANIFEST.json`. Update each changed file's SHA-256 there and
+run `scripts/check-adaptive-public.py` alongside the checks below. Its native
+bundle uses the same bootstrap format, with a separate manifest. Do not replace
+the root V18 bundle or mix the two environments.
+
 1. Create a branch in this public repository. Select source changes by explicit
    path; never copy a development tree, asset collection or artifacts directory.
 2. Review origin, license and privacy before copying. Keep examples synthetic

@@ -1,0 +1,183 @@
+{
+  "$defs": {
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 256,
+          "minLength": 1,
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    },
+    "NativeRun": {
+      "additionalProperties": false,
+      "properties": {
+        "coverage": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+            "type": "string"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "title": "Coverage",
+          "type": "array"
+        },
+        "founder": {
+          "enum": [
+            "nautil",
+            "ferro"
+          ],
+          "title": "Founder",
+          "type": "string"
+        },
+        "language": {
+          "enum": [
+            "en",
+            "pt"
+          ],
+          "title": "Language",
+          "type": "string"
+        },
+        "ordinary_saves": {
+          "items": {
+            "$ref": "#/$defs/FilePin"
+          },
+          "maxItems": 64,
+          "minItems": 2,
+          "title": "Ordinary Saves",
+          "type": "array"
+        },
+        "resolution": {
+          "anyOf": [
+            {
+              "enum": [
+                "hp",
+                "pp"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Resolution"
+        },
+        "run_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Run Id",
+          "type": "string"
+        },
+        "save_audit": {
+          "$ref": "#/$defs/FilePin"
+        },
+        "screenshots": {
+          "items": {
+            "$ref": "#/$defs/FilePin"
+          },
+          "maxItems": 512,
+          "minItems": 1,
+          "title": "Screenshots",
+          "type": "array"
+        },
+        "state_assertions": {
+          "$ref": "#/$defs/FilePin"
+        },
+        "visual_review": {
+          "$ref": "#/$defs/FilePin"
+        }
+      },
+      "required": [
+        "run_id",
+        "founder",
+        "language",
+        "state_assertions",
+        "visual_review",
+        "screenshots",
+        "ordinary_saves",
+        "coverage",
+        "save_audit"
+      ],
+      "title": "NativeRun",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "elf_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Elf Sha256",
+      "type": "string"
+    },
+    "engine_evidence": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "manifest_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Manifest Sha256",
+      "type": "string"
+    },
+    "mode": {
+      "const": "mgba_exact_rom",
+      "title": "Mode",
+      "type": "string"
+    },
+    "policy_comparison": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "predecessor_continuity": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "rom_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Rom Sha256",
+      "type": "string"
+    },
+    "runs": {
+      "items": {
+        "$ref": "#/$defs/NativeRun"
+      },
+      "maxItems": 16,
+      "minItems": 4,
+      "title": "Runs",
+      "type": "array"
+    },
+    "schema_version": {
+      "const": 2,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "status": {
+      "const": "verified",
+      "title": "Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "mode",
+    "status",
+    "manifest_sha256",
+    "rom_sha256",
+    "elf_sha256",
+    "runs",
+    "predecessor_continuity",
+    "engine_evidence",
+    "policy_comparison"
+  ],
+  "title": "NativeEvidence",
+  "type": "object"
+}

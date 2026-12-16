@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "handler": "helix.recovery-station.v1",
+  "first_flag": 2296,
+  "accepted_states": [0,177,178,179,180,181,182],
+  "clues": "existing_expedition_water_and_signal_observations",
+  "equipment": {"map": "HelixLaboratory", "x":7,"y":1},
+  "device": {"map":"HelixResearchPost","x":7,"y":5,"graphics":"OBJ_EVENT_GFX_SIGNAL_BEACON"},
+  "resolutions": ["restore_companion_hp", "restore_companion_pp"],
+  "cost": 0,
+  "rewards": "no_xp_no_items_no_births"
+}

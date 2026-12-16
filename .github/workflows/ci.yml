@@ -37,7 +37,29 @@ jobs:
       - run: uv run --locked python platform/rg34xx/smoke.py
       - run: uv run --locked python scripts/check-public.py
       - run: uv run --locked python scripts/check-public-native-fixtures.py
+      - run: uv run --locked python scripts/check-adaptive-public.py
       - run: uv run --locked python scripts/smoke-agent-tools.py
+  adaptive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      LANGSMITH_TRACING: "false"
+      LANGCHAIN_TRACING_V2: "false"
+      LANGGRAPH_ANALYTICS_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7
+        with:
+          version: "0.11.12"
+          enable-cache: false
+      - run: uv sync --project adaptive --locked --python 3.12 --extra generation
+      - run: python3 scripts/bootstrap-game.py --bundle adaptive/native-source --destination adaptive/game
+      - run: python3 scripts/bootstrap-game.py --bundle adaptive/native-source --destination adaptive/game
+      - run: make -C adaptive/game/tools/preproc
+      - run: uv run --offline --frozen python -m unittest discover -s tests -v
+        working-directory: adaptive
   container:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 10

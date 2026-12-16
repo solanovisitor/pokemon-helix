@@ -1,0 +1,1410 @@
+{
+  "acceptance_status": "public source reconstruction; packages disabled; not a qualified playable build",
+  "bootstrap_sha256": "ea52898da4d81e7f8aaf86660897ea3853c769e46a6c8d80f1057d2fce4ddf2e",
+  "bundle_files": {
+    "helix.patch": {
+      "bytes": 242749,
+      "sha256": "03716bc67e9a1de497b422ce428123cccae021396e7e0b1401c515c01447ae98"
+    },
+    "overlay/data/layouts/HelixFieldVillage/border.bin": {
+      "bytes": 8,
+      "sha256": "1cedb5b187dc6e470095d034b616e33269998409ae53d50aeb9e3f51cb9cd513"
+    },
+    "overlay/data/layouts/HelixFieldVillage/map.bin": {
+      "bytes": 1792,
+      "sha256": "2c4b079b8b623195565ac218aeb9bc8ebb04efb8a5f31b17dc82b66e2b75a5cc"
+    },
+    "overlay/data/layouts/HelixQuietGarden/border.bin": {
+      "bytes": 8,
+      "sha256": "1cedb5b187dc6e470095d034b616e33269998409ae53d50aeb9e3f51cb9cd513"
+    },
+    "overlay/data/layouts/HelixQuietGarden/map.bin": {
+      "bytes": 800,
+      "sha256": "74b4e9633684fa09b8e0c7dfab4fb99ed40be89847e27df107e77c7b13a32479"
+    },
+    "overlay/data/layouts/HelixResearchPost/border.bin": {
+      "bytes": 8,
+      "sha256": "efef8d5a9f8dbe5bb218e6b0cc452583eb9d1452b615b1c7ab66ad49c82e9d70"
+    },
+    "overlay/data/layouts/HelixResearchPost/map.bin": {
+      "bytes": 240,
+      "sha256": "936f5bd779cccf282b8227dfa973bf4ef6c2c86f2b971fff7e297ecad3eef70c"
+    },
+    "overlay/data/layouts/HelixShelterTrail/border.bin": {
+      "bytes": 8,
+      "sha256": "1cedb5b187dc6e470095d034b616e33269998409ae53d50aeb9e3f51cb9cd513"
+    },
+    "overlay/data/layouts/HelixShelterTrail/map.bin": {
+      "bytes": 1536,
+      "sha256": "7fdb7377d2224225bb22b717ef9680f8664f43998dd4384f3bb74e39244c8fa3"
+    },
+    "overlay/data/maps/HelixFieldVillage/map.json": {
+      "bytes": 2927,
+      "sha256": "dc285ca03adaea6f2cefc30953e140f1960a8688c622cfd1c81353815adc1b7f"
+    },
+    "overlay/data/maps/HelixFieldVillage/scripts.inc": {
+      "bytes": 166,
+      "sha256": "d7a80729b4ad12d7702803eabe0019f8b562da4ea3560046ca6d7b6b4027957a"
+    },
+    "overlay/data/maps/HelixLaboratory/map.json": {
+      "bytes": 4336,
+      "sha256": "a3884bf022300b9bcb0fd729d8669e51b9a3c04155650df0613d646f2c60af22"
+    },
+    "overlay/data/maps/HelixLaboratory/scripts.inc": {
+      "bytes": 24676,
+      "sha256": "d885dfe2121be30b063b93fd1f3a1c2361b4e186cb4bd588dbee1883689909a1"
+    },
+    "overlay/data/maps/HelixQuietGarden/map.json": {
+      "bytes": 2263,
+      "sha256": "56476f7f627462b3091fa26b3bacdb4c58630a9d38818f0f912609f58d069d8a"
+    },
+    "overlay/data/maps/HelixQuietGarden/scripts.inc": {
+      "bytes": 158,
+      "sha256": "63c87b0af4bc97a9d1b7038ebfaa7cd8347f195fadf69e98374640f2ba6454d4"
+    },
+    "overlay/data/maps/HelixResearchPost/map.json": {
+      "bytes": 2358,
+      "sha256": "ca8c375f83dbb1d286da3d89eadf5b45035754e2e307c773e17ed355d2c62cea"
+    },
+    "overlay/data/maps/HelixResearchPost/scripts.inc": {
+      "bytes": 40,
+      "sha256": "f0a3a751bd85fb52756849c444e78557987ba2c77c58f26ee5ed6e63940f19e7"
+    },
+    "overlay/data/maps/HelixShelterTrail/map.json": {
+      "bytes": 1569,
+      "sha256": "a066aa84c75be30451fd593f7bd6893e1d5f4645263b61345af51c2c01bba59a"
+    },
+    "overlay/data/maps/HelixShelterTrail/scripts.inc": {
+      "bytes": 40,
+      "sha256": "e42840f79f254ae3f7292b1030b19334ad4e9250adb717d4796a27ddcef70710"
+    },
+    "overlay/data/scripts/helix_content_expansion.inc": {
+      "bytes": 4970,
+      "sha256": "18ec9e2d0845f33fde34d1f1f1102d332b81676ddcd6e9a739777b60ab23262a"
+    },
+    "overlay/data/scripts/helix_dynamic.inc": {
+      "bytes": 5933,
+      "sha256": "2c2445296339a12286a930a9c1ef86327a04d288245e95b0963e2332b1a07446"
+    },
+    "overlay/data/scripts/helix_expansion.inc": {
+      "bytes": 5579,
+      "sha256": "766e7ba909773408bd3b8e7310ba741b1edaa936ba696a4fcd1787220da9b9b3"
+    },
+    "overlay/data/scripts/helix_expedition.inc": {
+      "bytes": 9091,
+      "sha256": "c7e5dc046bbd9382db7ee4ec25a78d5816972ae3102a54afe5fdfc2b30622f80"
+    },
+    "overlay/data/scripts/helix_interview.inc": {
+      "bytes": 2945,
+      "sha256": "9abe8959a1d549c989739a8f8b850d6f027bfd4129d4688239ddd173d775efd4"
+    },
+    "overlay/data/scripts/helix_jev_projects.inc": {
+      "bytes": 4454,
+      "sha256": "040a19ab3871e8358a01e9e0db20581d16e143d86d1fb2b870fcda465bd56d42"
+    },
+    "overlay/data/scripts/helix_lab_items.inc": {
+      "bytes": 3734,
+      "sha256": "0a99b5feba9ddaccd42a0ef931489151d232ffb3382d7a84c79224bb6cf50e69"
+    },
+    "overlay/data/scripts/helix_practice.inc": {
+      "bytes": 1524,
+      "sha256": "a69be12231d1cc63a1628ee4bed57951b9c25452c848d45b38578f48dd76384d"
+    },
+    "overlay/data/scripts/helix_quest.inc": {
+      "bytes": 4602,
+      "sha256": "14904ee94490d7ad496486aab67101382f7c4ad07205a1dbe91f34d3af791bb7"
+    },
+    "overlay/data/scripts/helix_region.inc": {
+      "bytes": 9795,
+      "sha256": "0c7d348cf640fa8cbc6660c607c9c40e977f984317ff54a33e768ac88a59ea28"
+    },
+    "overlay/data/scripts/helix_tactical_training.inc": {
+      "bytes": 1356,
+      "sha256": "912ec247f2a1a8f45b9fd2bdc223dbcd79d74287404394f0fc034ee5173e9e60"
+    },
+    "overlay/data/scripts/helix_universal.inc": {
+      "bytes": 2905,
+      "sha256": "82bfaead5804a136e7bf2e65fb66fc896d128d356c5983a3368ce88c021bf66e"
+    },
+    "overlay/graphics/aurora_title/coast.bin": {
+      "bytes": 2048,
+      "sha256": "1ddb8034276e44ca05fce9f5fe298ab3bd6edb41c5da1d065b6ebeee2bc15c58"
+    },
+    "overlay/graphics/helix_generated_title/night.8bpp": {
+      "bytes": 38464,
+      "sha256": "5bddf3b501d7a55e95ff1b31efd248f501990f9f3032ed47acdfe728831ce5bf"
+    },
+    "overlay/graphics/helix_generated_title/night.bin": {
+      "bytes": 2048,
+      "sha256": "1ddb8034276e44ca05fce9f5fe298ab3bd6edb41c5da1d065b6ebeee2bc15c58"
+    },
+    "overlay/graphics/helix_generated_title/night.gbapal": {
+      "bytes": 512,
+      "sha256": "7f7c1b3c748a692cc299c796c921449db6d9850fb76dc2c63d9d1ab7184e1ac6"
+    },
+    "overlay/graphics/helix_title/night.bin": {
+      "bytes": 2048,
+      "sha256": "1ddb8034276e44ca05fce9f5fe298ab3bd6edb41c5da1d065b6ebeee2bc15c58"
+    },
+    "overlay/graphics/helix_title_sprite_frames/frames.8bpp": {
+      "bytes": 73728,
+      "sha256": "b10061eeff698a0ed5519b5dbd6f69acdf86b5c9f326698127327fc231925b2c"
+    },
+    "overlay/graphics/object_events/palettes/signal_beacon.pal": {
+      "bytes": 174,
+      "sha256": "61daf81e0fc140b2e6e98f19474dcce93be21881b66d9be8818bbb2726f5189a"
+    },
+    "overlay/graphics/object_events/pics/misc/signal_beacon.png": {
+      "bytes": 267,
+      "sha256": "9c8b95b767f35f6a096e48c8acddff418f5ecd5e62e811cf5546264d674bbea7"
+    },
+    "overlay/graphics/pokemon/aurora_family_one/back.png": {
+      "bytes": 805,
+      "sha256": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7"
+    },
+    "overlay/graphics/pokemon/aurora_family_one/front.png": {
+      "bytes": 752,
+      "sha256": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42"
+    },
+    "overlay/graphics/pokemon/aurora_family_one/icon.png": {
+      "bytes": 1024,
+      "sha256": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999"
+    },
+    "overlay/graphics/pokemon/aurora_family_one/normal.pal": {
+      "bytes": 194,
+      "sha256": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972"
+    },
+    "overlay/graphics/pokemon/aurora_family_three/back.png": {
+      "bytes": 805,
+      "sha256": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7"
+    },
+    "overlay/graphics/pokemon/aurora_family_three/front.png": {
+      "bytes": 752,
+      "sha256": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42"
+    },
+    "overlay/graphics/pokemon/aurora_family_three/icon.png": {
+      "bytes": 1024,
+      "sha256": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999"
+    },
+    "overlay/graphics/pokemon/aurora_family_three/normal.pal": {
+      "bytes": 194,
+      "sha256": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972"
+    },
+    "overlay/graphics/pokemon/aurora_family_two/back.png": {
+      "bytes": 805,
+      "sha256": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7"
+    },
+    "overlay/graphics/pokemon/aurora_family_two/front.png": {
+      "bytes": 752,
+      "sha256": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42"
+    },
+    "overlay/graphics/pokemon/aurora_family_two/icon.png": {
+      "bytes": 1024,
+      "sha256": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999"
+    },
+    "overlay/graphics/pokemon/aurora_family_two/normal.pal": {
+      "bytes": 194,
+      "sha256": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972"
+    },
+    "overlay/graphics/pokemon/helix_child/back.png": {
+      "bytes": 805,
+      "sha256": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7"
+    },
+    "overlay/graphics/pokemon/helix_child/front.png": {
+      "bytes": 752,
+      "sha256": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42"
+    },
+    "overlay/graphics/pokemon/helix_child/icon.png": {
+      "bytes": 1024,
+      "sha256": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999"
+    },
+    "overlay/graphics/pokemon/helix_child/normal.pal": {
+      "bytes": 194,
+      "sha256": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972"
+    },
+    "overlay/graphics/pokemon/helix_founder_one/back.png": {
+      "bytes": 805,
+      "sha256": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7"
+    },
+    "overlay/graphics/pokemon/helix_founder_one/front.png": {
+      "bytes": 752,
+      "sha256": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42"
+    },
+    "overlay/graphics/pokemon/helix_founder_one/icon.png": {
+      "bytes": 1024,
+      "sha256": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999"
+    },
+    "overlay/graphics/pokemon/helix_founder_one/normal.pal": {
+      "bytes": 194,
+      "sha256": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972"
+    },
+    "overlay/graphics/pokemon/helix_founder_two/back.png": {
+      "bytes": 805,
+      "sha256": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7"
+    },
+    "overlay/graphics/pokemon/helix_founder_two/front.png": {
+      "bytes": 752,
+      "sha256": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42"
+    },
+    "overlay/graphics/pokemon/helix_founder_two/icon.png": {
+      "bytes": 1024,
+      "sha256": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999"
+    },
+    "overlay/graphics/pokemon/helix_founder_two/normal.pal": {
+      "bytes": 194,
+      "sha256": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972"
+    },
+    "overlay/graphics/pokemon/helix_rival/back.png": {
+      "bytes": 805,
+      "sha256": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7"
+    },
+    "overlay/graphics/pokemon/helix_rival/front.png": {
+      "bytes": 752,
+      "sha256": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42"
+    },
+    "overlay/graphics/pokemon/helix_rival/icon.png": {
+      "bytes": 1024,
+      "sha256": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999"
+    },
+    "overlay/graphics/pokemon/helix_rival/normal.pal": {
+      "bytes": 194,
+      "sha256": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972"
+    },
+    "overlay/graphics/pokemon/lumifin/back.png": {
+      "bytes": 805,
+      "sha256": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7"
+    },
+    "overlay/graphics/pokemon/lumifin/front.png": {
+      "bytes": 752,
+      "sha256": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42"
+    },
+    "overlay/graphics/pokemon/lumifin/icon.png": {
+      "bytes": 1024,
+      "sha256": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999"
+    },
+    "overlay/graphics/pokemon/lumifin/normal.pal": {
+      "bytes": 194,
+      "sha256": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972"
+    },
+    "overlay/graphics/pokemon/lumifin_child/back.png": {
+      "bytes": 750,
+      "sha256": "2fc6e2bad4cd21e86655e0d02669e838f3350504e9dbcd6507ce26c804c4febb"
+    },
+    "overlay/graphics/pokemon/lumifin_child/front.png": {
+      "bytes": 722,
+      "sha256": "55d91d83b3ddc5510b31952722c9c2ce57e5eb743d6fd9a77b356a2af77668f8"
+    },
+    "overlay/graphics/pokemon/lumifin_child/icon.png": {
+      "bytes": 348,
+      "sha256": "c8d23856ec21292864e2033043f12007c7a061966ae7cb6d4c06b7e3c94244fa"
+    },
+    "overlay/graphics/pokemon/lumifin_child/normal.pal": {
+      "bytes": 193,
+      "sha256": "c64f435db1e90025f95b4af2a0e6b64330d74b532b3c5081175272c66696a305"
+    },
+    "overlay/graphics/pokemon/lumifin_child_edited/back.png": {
+      "bytes": 774,
+      "sha256": "47efbf45169bc00969c2f54ee42cd5813135c566a1efc2d20c1f2f8d9baaf83a"
+    },
+    "overlay/graphics/pokemon/lumifin_child_edited/front.png": {
+      "bytes": 754,
+      "sha256": "b0116e30f0b6c5a3f2b96fd407440f3145a7f2dedb1eca47cd6eff0b4d3f68d2"
+    },
+    "overlay/graphics/pokemon/lumifin_child_edited/icon.png": {
+      "bytes": 351,
+      "sha256": "61bd998383c54961e3972a9e14a2a09dd19e9e4ed34be518d205e506cfdd2f61"
+    },
+    "overlay/graphics/pokemon/lumifin_child_edited/normal.pal": {
+      "bytes": 193,
+      "sha256": "c64f435db1e90025f95b4af2a0e6b64330d74b532b3c5081175272c66696a305"
+    },
+    "overlay/include/ai_bridge.h": {
+      "bytes": 732,
+      "sha256": "ac0570782ae3cd74649bb27c9b8fab6b2b20302d3b4fb79c9c249489eb868e7b"
+    },
+    "overlay/include/aurora_adventure.h": {
+      "bytes": 1425,
+      "sha256": "20f287190ef65f8c7659fef58d96acf85a6f074255af19bd0c055bedb7572f0a"
+    },
+    "overlay/include/aurora_combat.h": {
+      "bytes": 1501,
+      "sha256": "23db5625305e503118bca9c0a2b3182513de38a0d3c8cc886c2632ac9f4e8241"
+    },
+    "overlay/include/aurora_individual.h": {
+      "bytes": 1678,
+      "sha256": "c3ca2d3666f3b89269080370f1b51bc7d53bd58aae69a91917e0d6afcbc6f09b"
+    },
+    "overlay/include/aurora_roster.h": {
+      "bytes": 1701,
+      "sha256": "9b953155de2b3d82c6a1963910fba5107af9a13855e175453c5ffef8e49d491a"
+    },
+    "overlay/include/aurora_title.h": {
+      "bytes": 231,
+      "sha256": "646bf2d8de58ff913726294145080ef86540dc0b41b0fd56399f9f355e5eb6be"
+    },
+    "overlay/include/constants/ai_bridge.h": {
+      "bytes": 1026,
+      "sha256": "161e71333afaad4f8f7e560e4b2228b96e890eb4d4be8bf932a9341876439f0f"
+    },
+    "overlay/include/constants/aurora_adventure_content.h": {
+      "bytes": 858,
+      "sha256": "917825ac0cefd5068a36c28cb4974163d5ba72a048a287873b03b89a5faa9c6e"
+    },
+    "overlay/include/constants/aurora_individual.h": {
+      "bytes": 1140,
+      "sha256": "347641da91f47707f3929d0bb2494bceec87fef2249ab7042dbc3c1f63b97d04"
+    },
+    "overlay/include/constants/aurora_investigation.h": {
+      "bytes": 828,
+      "sha256": "ffd0e9ced1c69d58f74c3d1408d0e7c6105d40eeb487455243b6a7f1496f1336"
+    },
+    "overlay/include/constants/aurora_roster.h": {
+      "bytes": 574,
+      "sha256": "fbfb45decdbf6446ae18dddd01053e6ceab31ba5efec136182511087b998b8b0"
+    },
+    "overlay/include/constants/helix_genesis_content.h": {
+      "bytes": 214,
+      "sha256": "b9f16cd6839c875f7459ccde224afbad3f43d88c3ea99d127094ec249dd45e5e"
+    },
+    "overlay/include/constants/helix_public_fixture.h": {
+      "bytes": 5845,
+      "sha256": "063fb85e4a1c9c689802d59dc61abc18ca022655aa71a5d61475324f732ae9c5"
+    },
+    "overlay/include/constants/helix_settings.h": {
+      "bytes": 1309,
+      "sha256": "bb3d8052b47045cd6688a29beb68e68df2cade08d709b365d892a41dca5aeb74"
+    },
+    "overlay/include/helix_content_expansion.h": {
+      "bytes": 994,
+      "sha256": "8e3cbcfa7eb57c7d8695d23960dbc3875fd474a352f60811350e68ab0a0166b2"
+    },
+    "overlay/include/helix_content_storage.h": {
+      "bytes": 6627,
+      "sha256": "f7194459554547b88d2c106856fbbc115e470c07af924bc135525a9bb8081e25"
+    },
+    "overlay/include/helix_decisions.h": {
+      "bytes": 2726,
+      "sha256": "b0ba3dc1ad301e43e51ba02c9c088567b256edea6c489c2fe82fdcb657035fb4"
+    },
+    "overlay/include/helix_dynamic.h": {
+      "bytes": 1463,
+      "sha256": "d75906adcb0aeb6eda6cee2f8a89e669dead1f579003204cd62a79e78516de5a"
+    },
+    "overlay/include/helix_dynamic_history.h": {
+      "bytes": 3184,
+      "sha256": "fed432f852e8d6d75777ec994e586cc77160e989f298fa38d0e112ac77962abc"
+    },
+    "overlay/include/helix_dynamic_inactive.h": {
+      "bytes": 366,
+      "sha256": "e630640c937023305682f6997a8d4ab5975437e48641de7545cd369c1101ac4c"
+    },
+    "overlay/include/helix_dynamic_successor.h": {
+      "bytes": 1243,
+      "sha256": "7b7fc95dc1a930217788e814aa8808d27e8977446760d4998b394d6d19c7f9bd"
+    },
+    "overlay/include/helix_dynamic_training.h": {
+      "bytes": 421,
+      "sha256": "e93664ed1fbcfd56be327af4cd398a6f2ba7da375974718ce1eb85a1d440ad61"
+    },
+    "overlay/include/helix_exercise.h": {
+      "bytes": 1494,
+      "sha256": "c110182019e9372a0de9d33a6834c4161048196fb125de041d6eaca4d7402a6b"
+    },
+    "overlay/include/helix_expansion.h": {
+      "bytes": 753,
+      "sha256": "b18cced29a876b9a0608c14da0194322dcd472bce030ed95b9888e03c3cd33bc"
+    },
+    "overlay/include/helix_expansion_data.h": {
+      "bytes": 638,
+      "sha256": "38733274092ed1b775b5ce54ab747f3a7569de289a4a6da42acc0b94a4344160"
+    },
+    "overlay/include/helix_expedition.h": {
+      "bytes": 2118,
+      "sha256": "20f2be79a8f8ead64e930d8dd68905d09f02959cb7d513776700b6a3b148f419"
+    },
+    "overlay/include/helix_field_decisions.h": {
+      "bytes": 2155,
+      "sha256": "977dcfa59804c18b694eeb8c63638b4f95e4b66e3ab4d89f30287a2fd057e4af"
+    },
+    "overlay/include/helix_font.h": {
+      "bytes": 276,
+      "sha256": "be72c3ced94f76830c498fe2eaddcde827d64e04072b0b4f45e284fa12620e40"
+    },
+    "overlay/include/helix_forecast.h": {
+      "bytes": 1697,
+      "sha256": "9a4a1d23c832a9636fe1b40fbcf48689fa692433aa61a42d2108e1b14823e062"
+    },
+    "overlay/include/helix_genesis.h": {
+      "bytes": 2501,
+      "sha256": "faffcae338a1f025a485e18d25f416b20b90800160e0834814f93df372eb890a"
+    },
+    "overlay/include/helix_indicator_model.h": {
+      "bytes": 882,
+      "sha256": "8a364be9365711b4374b5ffedc87e9adb3b5ed16ce65b5cbf301348c2e64203c"
+    },
+    "overlay/include/helix_interview.h": {
+      "bytes": 488,
+      "sha256": "00786db466c32f06a9436db76a04c6faa6d88aa51c23aa89c3cd47a881087071"
+    },
+    "overlay/include/helix_jev_projects.h": {
+      "bytes": 848,
+      "sha256": "11ecb6cd176cf63b6f69c6f8c923969daff05cba63f37d227ad423500a6128ab"
+    },
+    "overlay/include/helix_lab_bridge.h": {
+      "bytes": 536,
+      "sha256": "f8332f072f0a92df5e827e11b3452ed562af0ad3f5904d0ed0fb37e3ded27ad8"
+    },
+    "overlay/include/helix_lab_items.h": {
+      "bytes": 1028,
+      "sha256": "b4d22325a4486dc834148f79aec7b94f41443a37da931b78b73545569b805c49"
+    },
+    "overlay/include/helix_locale.h": {
+      "bytes": 188,
+      "sha256": "1c155b76016ae35dfa9eda7e1ea1346c775542ddd4905bccc34a0cf4d4486545"
+    },
+    "overlay/include/helix_npc_context.h": {
+      "bytes": 1008,
+      "sha256": "5c2d38c30bd3e9775950a1dfb64bd771c8a964866207b92bb1d24aa39c527893"
+    },
+    "overlay/include/helix_opening_locale.h": {
+      "bytes": 1019,
+      "sha256": "a56b1a296b4a5619a4a86e31ccae2186c62d01d826336fd4193cf8e3f57adecc"
+    },
+    "overlay/include/helix_opponent.h": {
+      "bytes": 1419,
+      "sha256": "a0bfe7b007eb9e8e062dcf18893004e93766ebf5a4d3cce118202dc70e277e58"
+    },
+    "overlay/include/helix_party_locale.h": {
+      "bytes": 129,
+      "sha256": "8901a2318512c4b870688520a6b21c675f312aa8161d4926183ae57bcda5d9d5"
+    },
+    "overlay/include/helix_pokedex.h": {
+      "bytes": 719,
+      "sha256": "b51abac782f1f76603a6c081247d5990411d21b1fc55e51768aa7ad58618d295"
+    },
+    "overlay/include/helix_pokedex_locale.h": {
+      "bytes": 254,
+      "sha256": "c9a68301ba669274fe940a108a43f7c5cc9069e84b0b685ae4bf51f15e7d0322"
+    },
+    "overlay/include/helix_practice.h": {
+      "bytes": 1475,
+      "sha256": "0dde16877be4febb20287577012996579d88269204826b8c3c9de6e74604a499"
+    },
+    "overlay/include/helix_preferences.h": {
+      "bytes": 331,
+      "sha256": "a5128563b8605a2d96f3d3293abd29fbacd762a0b24bde9cc483990fd7bdfeca"
+    },
+    "overlay/include/helix_quest.h": {
+      "bytes": 2680,
+      "sha256": "aab54a34be5009494ce809e7291482f68955ae402940644b4afc87c835fb39c3"
+    },
+    "overlay/include/helix_quest_choice_page.h": {
+      "bytes": 537,
+      "sha256": "cf143e88a5a84d7292c3bf19f7bb0d0e2c538e944440ccd243a0138a1e2baa29"
+    },
+    "overlay/include/helix_quest_program.h": {
+      "bytes": 2339,
+      "sha256": "28db6917ea54631ba2cc7c65fd7eea05d88a69897fad9a00f3a2744c3c7982ba"
+    },
+    "overlay/include/helix_quest_successor.h": {
+      "bytes": 1846,
+      "sha256": "f50138f5dec923eb02f301e67cf8ae95c8c5fc0237055ef7b464697e34c20a7b"
+    },
+    "overlay/include/helix_region.h": {
+      "bytes": 408,
+      "sha256": "2116458364f8a384c861413be5c0106de45f6c72a85892f59b7853618267f324"
+    },
+    "overlay/include/helix_replay.h": {
+      "bytes": 778,
+      "sha256": "4801e429e3f96970b3830ee3a7a3c9a01752ce5a12855cbc07aa445eb782354c"
+    },
+    "overlay/include/helix_settings.h": {
+      "bytes": 1461,
+      "sha256": "5e4630848f1f8aced25298d5c0cad09b72eb44c4b25b0c4a452f520319f9903e"
+    },
+    "overlay/include/helix_signal.h": {
+      "bytes": 394,
+      "sha256": "0b10935e163ba3a2f9e68b883ec644d98bc2aeed564c21d57f0a7ef0bfd0e3d3"
+    },
+    "overlay/include/helix_summary_locale.h": {
+      "bytes": 120,
+      "sha256": "47b032eafe02140f3bf9634b7e66e2146760faeefd8fd65d2095b70b1e9c4811"
+    },
+    "overlay/include/helix_tactical_policy.h": {
+      "bytes": 489,
+      "sha256": "fe52ebdfad476b70b1871be68990b7ab5c19229106014c4fc505042a08545b39"
+    },
+    "overlay/include/helix_tactical_training.h": {
+      "bytes": 784,
+      "sha256": "c9cccb66bd0061f0f05a7a7f0bbffdcd545739dda1d888d176368ce96ddb2712"
+    },
+    "overlay/include/helix_tactics.h": {
+      "bytes": 1391,
+      "sha256": "b0c038dff53a05b40bafe7dbb0b68926fe90f22ce282423995facc3c330c5f58"
+    },
+    "overlay/include/helix_trainer_card_locale.h": {
+      "bytes": 149,
+      "sha256": "a1f2a330d3918cd8365c8c8b469bc2a462a539eca58e8ad19f4f68fe9acf43c2"
+    },
+    "overlay/include/helix_trainer_extras.h": {
+      "bytes": 654,
+      "sha256": "84324537011654c2c28e8013134374b8a421c0774c02b01108aba76f94f4527c"
+    },
+    "overlay/include/helix_training_data.h": {
+      "bytes": 341,
+      "sha256": "ea4570fd03e9f631c7a3bbe26fa9a2ab5998bf62cb47436941349b8d833e783a"
+    },
+    "overlay/include/helix_type_locale.h": {
+      "bytes": 267,
+      "sha256": "8a463e8aca38d3ae87db89117a3a3f2dba0ef63e1c14166ea37f62ca2b1691c0"
+    },
+    "overlay/include/helix_ui_locale.h": {
+      "bytes": 187,
+      "sha256": "f24ea29a24edffca79b147a9ab99de202956f7dbc9f256b8200e432da670010b"
+    },
+    "overlay/include/helix_universal.h": {
+      "bytes": 1885,
+      "sha256": "c0d74c6987fa70d0930f144de958eae71d232da78e0c3b89b7692a8e5ec4096a"
+    },
+    "overlay/include/helix_universal_types.h": {
+      "bytes": 1305,
+      "sha256": "da297215ecf29d895e173d5605cb0b7347072bd53538563173f69bd6d2642397"
+    },
+    "overlay/include/pokemon_birth.h": {
+      "bytes": 972,
+      "sha256": "eb3c022cd5a67edfff872d3feb849f0adbb55366e6b271063d3f5636bb45f6ba"
+    },
+    "overlay/src/ai_bridge.c": {
+      "bytes": 11182,
+      "sha256": "8e5fee0a70fc1aa5259ca7881b638bdb90ba31121bd8e953f07fba45c766c409"
+    },
+    "overlay/src/aurora_adventure.c": {
+      "bytes": 15395,
+      "sha256": "fcf909c34fa2471fc886199add69d034bf24508a3cfea35757cf66fade7a453d"
+    },
+    "overlay/src/aurora_combat.c": {
+      "bytes": 13017,
+      "sha256": "66da3923e2427f04cac316344094baf5c8c97cb63bb13563e4346308224b7cbe"
+    },
+    "overlay/src/aurora_individual.c": {
+      "bytes": 21808,
+      "sha256": "31f4309c0e2c06d49edefe54fac6d165b67e4fdbc67ee54699728467f0fd39fb"
+    },
+    "overlay/src/aurora_roster.c": {
+      "bytes": 14114,
+      "sha256": "07dc7f07071548457e9fe92c7fb66e4abd780f3cd77540d5adc28fadbbb9704a"
+    },
+    "overlay/src/aurora_title.c": {
+      "bytes": 15582,
+      "sha256": "dd773515ac3a75ddec770095b303d9cadd311728ddb75f3c98fc7b26f27c894e"
+    },
+    "overlay/src/data/aurora_individual_art.h": {
+      "bytes": 13301,
+      "sha256": "316c634f2cafe705d5ec42b561c567e0cf0dd12198c387bf19bb4caff4b91a69"
+    },
+    "overlay/src/data/aurora_title_lights.h": {
+      "bytes": 106,
+      "sha256": "cb624874014a949a947c0d1b14a4b605def67a49369565e5d1e87f4c10ed9f10"
+    },
+    "overlay/src/data/helix_generated_title.h": {
+      "bytes": 372,
+      "sha256": "fd59679cd0cd08145e045f53015f30a05eb9568026b7a18f19def4791e860fe5"
+    },
+    "overlay/src/data/helix_timezones.h": {
+      "bytes": 23723,
+      "sha256": "dc50ab9189749dfd336bfa1b69cb2293eba62fbebbec8ec334de158290c8cf21"
+    },
+    "overlay/src/data/helix_title_lights.h": {
+      "bytes": 528,
+      "sha256": "8bdd890bbfe84ab7f93819916e6b46025177ec30623324ce2563823621ad7434"
+    },
+    "overlay/src/data/helix_title_sprite_frames.h": {
+      "bytes": 313,
+      "sha256": "5722b2324e558fe0f9e74357d53e81dadd9f9913a55907d0cc58d3e59f2b5f9e"
+    },
+    "overlay/src/data/pokemon/teachable_learnsets.h": {
+      "bytes": 829587,
+      "sha256": "46f887399c541b27afce31c7c315151618720ae9afaeba9d34deeda82b30888c"
+    },
+    "overlay/src/helix_content_expansion.c": {
+      "bytes": 13041,
+      "sha256": "8bb5dce119f5f389132a6ab325ce20cf686201cb1cfd22cb5d6b790a6f0e0bf5"
+    },
+    "overlay/src/helix_content_storage.c": {
+      "bytes": 26891,
+      "sha256": "bc69386dead21db8bb372a315905b0d9c8e2a7408dc9daed8cc231ba2319d9e3"
+    },
+    "overlay/src/helix_decisions.c": {
+      "bytes": 10786,
+      "sha256": "3b73e3ff376cea664497a0cbb8e23b7a0d3a62fdf5a3cf7d2260d909b1805250"
+    },
+    "overlay/src/helix_dynamic.c": {
+      "bytes": 26609,
+      "sha256": "3a4ff0faa54e7f0c0376dc3a12a7d61c2e1381f59afc656ceda05a3022b86d99"
+    },
+    "overlay/src/helix_dynamic_history.c": {
+      "bytes": 22614,
+      "sha256": "c4734f77e82c1f3aa135f19e5ba15bb7b71400f5a400df8c33d5ba69dd24f8aa"
+    },
+    "overlay/src/helix_dynamic_inactive.c": {
+      "bytes": 4741,
+      "sha256": "2a61cb9fb393f6f0b6134cd88aece5fbd2b6e416d51df14ced199730b3b18711"
+    },
+    "overlay/src/helix_dynamic_successor.c": {
+      "bytes": 12549,
+      "sha256": "2fa91b9f281edca86c95a52524c0b87366aad270b8888c52e5785102822fbd25"
+    },
+    "overlay/src/helix_dynamic_training.c": {
+      "bytes": 5309,
+      "sha256": "f957ee01c3a964d246f9c4cc366762d52cec08b142abfc6f990765fe95600402"
+    },
+    "overlay/src/helix_exercise.c": {
+      "bytes": 6874,
+      "sha256": "c86348889362d4450b4ad43e886db16ccd71258fdee80e470685d0b2cc64c22b"
+    },
+    "overlay/src/helix_expansion.c": {
+      "bytes": 13673,
+      "sha256": "c51558cd86ed016654408eb4e60665d0e8fa4bd6b83017fe3bf740da856addf2"
+    },
+    "overlay/src/helix_expedition.c": {
+      "bytes": 30564,
+      "sha256": "fedea41f0434290860e58800743b1a36c82fe12a826c179f3de532c8bba14585"
+    },
+    "overlay/src/helix_field_decisions.c": {
+      "bytes": 16551,
+      "sha256": "13b2c41ef8feff37b9bd5e3413eda01ba401c62c16ec4791c31a11d0e18fbbfe"
+    },
+    "overlay/src/helix_font.c": {
+      "bytes": 1236,
+      "sha256": "8c114888beff893ecf6768b2fb25dd03eb9cc9065ed99f557dce479373cc34a6"
+    },
+    "overlay/src/helix_forecast.c": {
+      "bytes": 8315,
+      "sha256": "0461d85b57c0f4af1c1ea6f5e68ca2890ba391f51764a5d595c538e68bbf5e43"
+    },
+    "overlay/src/helix_genesis.c": {
+      "bytes": 25336,
+      "sha256": "85aa3888dff02c1445b0fe55307e4090e3b7e447e0e06888ce5b5bc772b62d79"
+    },
+    "overlay/src/helix_indicator_model.c": {
+      "bytes": 1688,
+      "sha256": "0cc3052a636ad96aaa53b33476d1af70c2ea55a7f78660ec69d39bccc6f6c65d"
+    },
+    "overlay/src/helix_interview.c": {
+      "bytes": 7370,
+      "sha256": "543611442347cfb58bd0d53e97c4992dbb21f795ff66e19ded99c583f34a2b11"
+    },
+    "overlay/src/helix_jev_projects.c": {
+      "bytes": 14962,
+      "sha256": "7be0ad65cc8dd3ba8ca817c3ce65f2ade745272f145fcdecb35a6fd3e97f700f"
+    },
+    "overlay/src/helix_lab.c": {
+      "bytes": 8439,
+      "sha256": "33818ef5bd4ad6cb530864bbfc9e2e4804aacdfab1114bd1840bf9b126f9f7bd"
+    },
+    "overlay/src/helix_lab_bridge.c": {
+      "bytes": 5044,
+      "sha256": "9681c8e0156f0752f2f7421cffc26c5b1e9615036e863fa96fcb6143753c1f31"
+    },
+    "overlay/src/helix_lab_items.c": {
+      "bytes": 19400,
+      "sha256": "c1d478a801592b6e28b58d9aa326a6276d83f872729d4960725a9dc56b86bad7"
+    },
+    "overlay/src/helix_locale.c": {
+      "bytes": 738,
+      "sha256": "339f70185fafddbe248fdfe66d379bd0571f0923df7baabb052a2a796c434b21"
+    },
+    "overlay/src/helix_npc_context.c": {
+      "bytes": 4204,
+      "sha256": "d5b691ecefcb1f347a31af7a1d4b10a01ab03ff8bc602cde54e7c87fe4b1be75"
+    },
+    "overlay/src/helix_opening_locale.c": {
+      "bytes": 14561,
+      "sha256": "a9fc0a289f54b78cca2565a06c2d4cb3ea73fbadc906f23d16f9081a642903fe"
+    },
+    "overlay/src/helix_opponent.c": {
+      "bytes": 15422,
+      "sha256": "3c494e0d2e0d57910de5c0c4bd1af65c6346d32f70afabdbb6690d9649f64dd5"
+    },
+    "overlay/src/helix_party_locale.c": {
+      "bytes": 1435,
+      "sha256": "a60be241f5e9ce96a9182badbc1aa8097fead519f9bf7e2cd19ca087b46969de"
+    },
+    "overlay/src/helix_pokedex.c": {
+      "bytes": 22805,
+      "sha256": "86596b647fcdf94f2d65ee09b0715a60a5b7bbcda4692989299b97c4ea9c8ee0"
+    },
+    "overlay/src/helix_pokedex_locale.c": {
+      "bytes": 10774,
+      "sha256": "afc90d94197b4313006d1988c6d0846ff3e6ba74ae3262d466124f34162b9d47"
+    },
+    "overlay/src/helix_practice.c": {
+      "bytes": 23407,
+      "sha256": "5576eeec6894c7d3a36e6aff7fb67877c89c0760191668afafbc816ced1c65c1"
+    },
+    "overlay/src/helix_preferences.c": {
+      "bytes": 1427,
+      "sha256": "a6ce163d61cafd310f2720920903e7dca8496b0548f007d89a7725995f6fe149"
+    },
+    "overlay/src/helix_quest.c": {
+      "bytes": 19907,
+      "sha256": "c824c5bc562a88017078e19ff14a3db6eb019b1d696bf4ffad2036a0f96c1895"
+    },
+    "overlay/src/helix_quest_choice_page.c": {
+      "bytes": 1069,
+      "sha256": "52e1213054139124094aaba25b9f1b6b5c7121196ce078d1062be5e2a6e907be"
+    },
+    "overlay/src/helix_quest_program.c": {
+      "bytes": 7125,
+      "sha256": "7a8231e37a67bbcc35c6fcef859e16d44aed7873c837638719fb8bf85c202b40"
+    },
+    "overlay/src/helix_quest_successor.c": {
+      "bytes": 12569,
+      "sha256": "ae2644fea9ea6e4940b5f2addd78ba76475a4d381b824a9f1924523a8876f91b"
+    },
+    "overlay/src/helix_region.c": {
+      "bytes": 18875,
+      "sha256": "0cf1ff4efbe1cfab15ac1d79c92d9cb126037a94e32b6e7fc422ba43d09b8a7b"
+    },
+    "overlay/src/helix_replay.c": {
+      "bytes": 5366,
+      "sha256": "9407cb1d0780ef108a606bbb5889e3d490665003e0b581d0daa804698c97a6a8"
+    },
+    "overlay/src/helix_settings.c": {
+      "bytes": 8515,
+      "sha256": "614c4703c901d92d3d2f081f101d69ce606961a57a2022171e2ebc5394ad47e3"
+    },
+    "overlay/src/helix_signal.c": {
+      "bytes": 8003,
+      "sha256": "993fad82b898c40ee842c6a29eb09d11412571c74251a8e3ce298ecc357d9bbd"
+    },
+    "overlay/src/helix_summary_locale.c": {
+      "bytes": 3033,
+      "sha256": "5473d8f09aa69d8118b09657203b89d0c3b4d5ebabd849e4ef4cbe345e0665c8"
+    },
+    "overlay/src/helix_tactical_policy.c": {
+      "bytes": 3234,
+      "sha256": "90cb1072aeae0f6d2f233d7dee04220a44e80695f75a7aa4d5a01a57453a943b"
+    },
+    "overlay/src/helix_tactical_training.c": {
+      "bytes": 6746,
+      "sha256": "daa2a269d02252c7a73bcf62e254688429372d69ec8a55c7cd327b1c644a99d7"
+    },
+    "overlay/src/helix_tactics.c": {
+      "bytes": 21901,
+      "sha256": "11a59f5e82bacc009f27da867d26741b5688b64034c6b49edd87c13e4d937f52"
+    },
+    "overlay/src/helix_trainer_card_locale.c": {
+      "bytes": 2689,
+      "sha256": "9e3da1e046111849dd182760f4285a5917883593ba83fd707e3e7dace9f72525"
+    },
+    "overlay/src/helix_trainer_extras.c": {
+      "bytes": 2247,
+      "sha256": "39f86f5d6f690527d2bf2c3118682532f35aecc88f18c11ef9c24d1ac05cc9e0"
+    },
+    "overlay/src/helix_type_locale.c": {
+      "bytes": 4432,
+      "sha256": "1a7d5f9ac475541c486c7f39dbda01d11d205b5d390deebeba40939e3779ec31"
+    },
+    "overlay/src/helix_ui_locale.c": {
+      "bytes": 26974,
+      "sha256": "37fa72d8f643e9478b1c9840014efa2fe0d18d09a8acbfb78e52dfffd68175a0"
+    },
+    "overlay/src/helix_universal.c": {
+      "bytes": 11445,
+      "sha256": "34999f1b11426e6690580798af285f11d388264e91ba22f388d99568a619378b"
+    },
+    "overlay/src/helix_universal_codec.c": {
+      "bytes": 3219,
+      "sha256": "d475a73ab3af03b999a0de694a1c58ce613691fbd98ead914dd3175afc8fecd7"
+    },
+    "overlay/src/pokemon_birth.c": {
+      "bytes": 3640,
+      "sha256": "6bd2618b66aa74a7fccdc51bfb62c3e3a0692b932ebd8fc51bbe0676a9865077"
+    },
+    "overlay/tools/learnset_helpers/test_make_teaching_types.py": {
+      "bytes": 4938,
+      "sha256": "30fdad7bd84441a199d55a94688b4b17f69f4935d7bb020675affdcd80bcca38"
+    }
+  },
+  "development_native_revision": "b3e2135d6d886f500c1d648bd1aeadd6f613c91b",
+  "license": "Native integration is excluded from root MIT; preserve upstream notices.",
+  "overlay_paths": [
+    "data/layouts/HelixFieldVillage/border.bin",
+    "data/layouts/HelixFieldVillage/map.bin",
+    "data/layouts/HelixQuietGarden/border.bin",
+    "data/layouts/HelixQuietGarden/map.bin",
+    "data/layouts/HelixResearchPost/border.bin",
+    "data/layouts/HelixResearchPost/map.bin",
+    "data/layouts/HelixShelterTrail/border.bin",
+    "data/layouts/HelixShelterTrail/map.bin",
+    "data/maps/HelixFieldVillage/map.json",
+    "data/maps/HelixFieldVillage/scripts.inc",
+    "data/maps/HelixLaboratory/map.json",
+    "data/maps/HelixLaboratory/scripts.inc",
+    "data/maps/HelixQuietGarden/map.json",
+    "data/maps/HelixQuietGarden/scripts.inc",
+    "data/maps/HelixResearchPost/map.json",
+    "data/maps/HelixResearchPost/scripts.inc",
+    "data/maps/HelixShelterTrail/map.json",
+    "data/maps/HelixShelterTrail/scripts.inc",
+    "data/scripts/helix_content_expansion.inc",
+    "data/scripts/helix_dynamic.inc",
+    "data/scripts/helix_expansion.inc",
+    "data/scripts/helix_expedition.inc",
+    "data/scripts/helix_interview.inc",
+    "data/scripts/helix_jev_projects.inc",
+    "data/scripts/helix_lab_items.inc",
+    "data/scripts/helix_practice.inc",
+    "data/scripts/helix_quest.inc",
+    "data/scripts/helix_region.inc",
+    "data/scripts/helix_tactical_training.inc",
+    "data/scripts/helix_universal.inc",
+    "graphics/aurora_title/coast.bin",
+    "graphics/helix_generated_title/night.8bpp",
+    "graphics/helix_generated_title/night.bin",
+    "graphics/helix_generated_title/night.gbapal",
+    "graphics/helix_title/night.bin",
+    "graphics/helix_title_sprite_frames/frames.8bpp",
+    "graphics/object_events/palettes/signal_beacon.pal",
+    "graphics/object_events/pics/misc/signal_beacon.png",
+    "graphics/pokemon/aurora_family_one/back.png",
+    "graphics/pokemon/aurora_family_one/front.png",
+    "graphics/pokemon/aurora_family_one/icon.png",
+    "graphics/pokemon/aurora_family_one/normal.pal",
+    "graphics/pokemon/aurora_family_three/back.png",
+    "graphics/pokemon/aurora_family_three/front.png",
+    "graphics/pokemon/aurora_family_three/icon.png",
+    "graphics/pokemon/aurora_family_three/normal.pal",
+    "graphics/pokemon/aurora_family_two/back.png",
+    "graphics/pokemon/aurora_family_two/front.png",
+    "graphics/pokemon/aurora_family_two/icon.png",
+    "graphics/pokemon/aurora_family_two/normal.pal",
+    "graphics/pokemon/helix_child/back.png",
+    "graphics/pokemon/helix_child/front.png",
+    "graphics/pokemon/helix_child/icon.png",
+    "graphics/pokemon/helix_child/normal.pal",
+    "graphics/pokemon/helix_founder_one/back.png",
+    "graphics/pokemon/helix_founder_one/front.png",
+    "graphics/pokemon/helix_founder_one/icon.png",
+    "graphics/pokemon/helix_founder_one/normal.pal",
+    "graphics/pokemon/helix_founder_two/back.png",
+    "graphics/pokemon/helix_founder_two/front.png",
+    "graphics/pokemon/helix_founder_two/icon.png",
+    "graphics/pokemon/helix_founder_two/normal.pal",
+    "graphics/pokemon/helix_rival/back.png",
+    "graphics/pokemon/helix_rival/front.png",
+    "graphics/pokemon/helix_rival/icon.png",
+    "graphics/pokemon/helix_rival/normal.pal",
+    "graphics/pokemon/lumifin/back.png",
+    "graphics/pokemon/lumifin/front.png",
+    "graphics/pokemon/lumifin/icon.png",
+    "graphics/pokemon/lumifin/normal.pal",
+    "graphics/pokemon/lumifin_child/back.png",
+    "graphics/pokemon/lumifin_child/front.png",
+    "graphics/pokemon/lumifin_child/icon.png",
+    "graphics/pokemon/lumifin_child/normal.pal",
+    "graphics/pokemon/lumifin_child_edited/back.png",
+    "graphics/pokemon/lumifin_child_edited/front.png",
+    "graphics/pokemon/lumifin_child_edited/icon.png",
+    "graphics/pokemon/lumifin_child_edited/normal.pal",
+    "include/ai_bridge.h",
+    "include/aurora_adventure.h",
+    "include/aurora_combat.h",
+    "include/aurora_individual.h",
+    "include/aurora_roster.h",
+    "include/aurora_title.h",
+    "include/constants/ai_bridge.h",
+    "include/constants/aurora_adventure_content.h",
+    "include/constants/aurora_individual.h",
+    "include/constants/aurora_investigation.h",
+    "include/constants/aurora_roster.h",
+    "include/constants/helix_genesis_content.h",
+    "include/constants/helix_public_fixture.h",
+    "include/constants/helix_settings.h",
+    "include/helix_content_expansion.h",
+    "include/helix_content_storage.h",
+    "include/helix_decisions.h",
+    "include/helix_dynamic.h",
+    "include/helix_dynamic_history.h",
+    "include/helix_dynamic_inactive.h",
+    "include/helix_dynamic_successor.h",
+    "include/helix_dynamic_training.h",
+    "include/helix_exercise.h",
+    "include/helix_expansion.h",
+    "include/helix_expansion_data.h",
+    "include/helix_expedition.h",
+    "include/helix_field_decisions.h",
+    "include/helix_font.h",
+    "include/helix_forecast.h",
+    "include/helix_genesis.h",
+    "include/helix_indicator_model.h",
+    "include/helix_interview.h",
+    "include/helix_jev_projects.h",
+    "include/helix_lab_bridge.h",
+    "include/helix_lab_items.h",
+    "include/helix_locale.h",
+    "include/helix_npc_context.h",
+    "include/helix_opening_locale.h",
+    "include/helix_opponent.h",
+    "include/helix_party_locale.h",
+    "include/helix_pokedex.h",
+    "include/helix_pokedex_locale.h",
+    "include/helix_practice.h",
+    "include/helix_preferences.h",
+    "include/helix_quest.h",
+    "include/helix_quest_choice_page.h",
+    "include/helix_quest_program.h",
+    "include/helix_quest_successor.h",
+    "include/helix_region.h",
+    "include/helix_replay.h",
+    "include/helix_settings.h",
+    "include/helix_signal.h",
+    "include/helix_summary_locale.h",
+    "include/helix_tactical_policy.h",
+    "include/helix_tactical_training.h",
+    "include/helix_tactics.h",
+    "include/helix_trainer_card_locale.h",
+    "include/helix_trainer_extras.h",
+    "include/helix_training_data.h",
+    "include/helix_type_locale.h",
+    "include/helix_ui_locale.h",
+    "include/helix_universal.h",
+    "include/helix_universal_types.h",
+    "include/pokemon_birth.h",
+    "src/ai_bridge.c",
+    "src/aurora_adventure.c",
+    "src/aurora_combat.c",
+    "src/aurora_individual.c",
+    "src/aurora_roster.c",
+    "src/aurora_title.c",
+    "src/data/aurora_individual_art.h",
+    "src/data/aurora_title_lights.h",
+    "src/data/helix_generated_title.h",
+    "src/data/helix_timezones.h",
+    "src/data/helix_title_lights.h",
+    "src/data/helix_title_sprite_frames.h",
+    "src/data/pokemon/teachable_learnsets.h",
+    "src/helix_content_expansion.c",
+    "src/helix_content_storage.c",
+    "src/helix_decisions.c",
+    "src/helix_dynamic.c",
+    "src/helix_dynamic_history.c",
+    "src/helix_dynamic_inactive.c",
+    "src/helix_dynamic_successor.c",
+    "src/helix_dynamic_training.c",
+    "src/helix_exercise.c",
+    "src/helix_expansion.c",
+    "src/helix_expedition.c",
+    "src/helix_field_decisions.c",
+    "src/helix_font.c",
+    "src/helix_forecast.c",
+    "src/helix_genesis.c",
+    "src/helix_indicator_model.c",
+    "src/helix_interview.c",
+    "src/helix_jev_projects.c",
+    "src/helix_lab.c",
+    "src/helix_lab_bridge.c",
+    "src/helix_lab_items.c",
+    "src/helix_locale.c",
+    "src/helix_npc_context.c",
+    "src/helix_opening_locale.c",
+    "src/helix_opponent.c",
+    "src/helix_party_locale.c",
+    "src/helix_pokedex.c",
+    "src/helix_pokedex_locale.c",
+    "src/helix_practice.c",
+    "src/helix_preferences.c",
+    "src/helix_quest.c",
+    "src/helix_quest_choice_page.c",
+    "src/helix_quest_program.c",
+    "src/helix_quest_successor.c",
+    "src/helix_region.c",
+    "src/helix_replay.c",
+    "src/helix_settings.c",
+    "src/helix_signal.c",
+    "src/helix_summary_locale.c",
+    "src/helix_tactical_policy.c",
+    "src/helix_tactical_training.c",
+    "src/helix_tactics.c",
+    "src/helix_trainer_card_locale.c",
+    "src/helix_trainer_extras.c",
+    "src/helix_type_locale.c",
+    "src/helix_ui_locale.c",
+    "src/helix_universal.c",
+    "src/helix_universal_codec.c",
+    "src/pokemon_birth.c",
+    "tools/learnset_helpers/test_make_teaching_types.py"
+  ],
+  "public_fixture_namespace": "pokemon-helix/public-source-fixture/v1",
+  "result_files": {
+    "Makefile": "c116674527d4cc44d76fceb7860d2eefc9f3a37b78be70dfb6e31492b082a456",
+    "charmap.txt": "44ac99fe0fd755f8406f582f4d596ac654c38bc526b979d2c3af234cb9bb2d70",
+    "data/event_scripts.s": "6215448cd797a2080e5edbf9520825d29181b9592fe17f2752b7674f390e6b45",
+    "data/layouts/HelixFieldVillage/border.bin": "1cedb5b187dc6e470095d034b616e33269998409ae53d50aeb9e3f51cb9cd513",
+    "data/layouts/HelixFieldVillage/map.bin": "2c4b079b8b623195565ac218aeb9bc8ebb04efb8a5f31b17dc82b66e2b75a5cc",
+    "data/layouts/HelixQuietGarden/border.bin": "1cedb5b187dc6e470095d034b616e33269998409ae53d50aeb9e3f51cb9cd513",
+    "data/layouts/HelixQuietGarden/map.bin": "74b4e9633684fa09b8e0c7dfab4fb99ed40be89847e27df107e77c7b13a32479",
+    "data/layouts/HelixResearchPost/border.bin": "efef8d5a9f8dbe5bb218e6b0cc452583eb9d1452b615b1c7ab66ad49c82e9d70",
+    "data/layouts/HelixResearchPost/map.bin": "936f5bd779cccf282b8227dfa973bf4ef6c2c86f2b971fff7e297ecad3eef70c",
+    "data/layouts/HelixShelterTrail/border.bin": "1cedb5b187dc6e470095d034b616e33269998409ae53d50aeb9e3f51cb9cd513",
+    "data/layouts/HelixShelterTrail/map.bin": "7fdb7377d2224225bb22b717ef9680f8664f43998dd4384f3bb74e39244c8fa3",
+    "data/layouts/layouts.json": "5dec6e7e974ceb94ec8225c76e82acf478704c92bde44c7dac4ea169b462c510",
+    "data/maps/HelixFieldVillage/map.json": "dc285ca03adaea6f2cefc30953e140f1960a8688c622cfd1c81353815adc1b7f",
+    "data/maps/HelixFieldVillage/scripts.inc": "d7a80729b4ad12d7702803eabe0019f8b562da4ea3560046ca6d7b6b4027957a",
+    "data/maps/HelixLaboratory/map.json": "a3884bf022300b9bcb0fd729d8669e51b9a3c04155650df0613d646f2c60af22",
+    "data/maps/HelixLaboratory/scripts.inc": "d885dfe2121be30b063b93fd1f3a1c2361b4e186cb4bd588dbee1883689909a1",
+    "data/maps/HelixQuietGarden/map.json": "56476f7f627462b3091fa26b3bacdb4c58630a9d38818f0f912609f58d069d8a",
+    "data/maps/HelixQuietGarden/scripts.inc": "63c87b0af4bc97a9d1b7038ebfaa7cd8347f195fadf69e98374640f2ba6454d4",
+    "data/maps/HelixResearchPost/map.json": "ca8c375f83dbb1d286da3d89eadf5b45035754e2e307c773e17ed355d2c62cea",
+    "data/maps/HelixResearchPost/scripts.inc": "f0a3a751bd85fb52756849c444e78557987ba2c77c58f26ee5ed6e63940f19e7",
+    "data/maps/HelixShelterTrail/map.json": "a066aa84c75be30451fd593f7bd6893e1d5f4645263b61345af51c2c01bba59a",
+    "data/maps/HelixShelterTrail/scripts.inc": "e42840f79f254ae3f7292b1030b19334ad4e9250adb717d4796a27ddcef70710",
+    "data/maps/LittlerootTown/map.json": "071a2c46aa7afe19091acdac79831789ffa213f25207d76fc675fa4efc16d0ff",
+    "data/maps/LittlerootTown/scripts.inc": "554dad4867cf7c27b68e421d8ea9d9e3dc9d7b932b4e17afc7bc2b56244dac8d",
+    "data/maps/OldaleTown/map.json": "6c34c0ba147cb23d903246dafdca42b5ae7d93fdc8e2704ca29cd972e7d83817",
+    "data/maps/OldaleTown/scripts.inc": "91968538feaf69428a58be3f9fece6c8db18fb4bea8b076c209010a7419c1220",
+    "data/maps/OldaleTown_House1/map.json": "7dc2a785e7a9b590e18a5880b1f2f285f30a02a04ed7e36fb5c1c7b0e3d7da6c",
+    "data/maps/OldaleTown_House1/scripts.inc": "16ef02721e76f7c20ddc93ed120cc897b8d8d1682be833a6119a4889c9973fd5",
+    "data/maps/OldaleTown_Mart/scripts.inc": "01da66c74f4583d630970fd5ca2ad38bb7e2e5cd1126c350727194426f9afff3",
+    "data/maps/Route101/map.json": "f34a25a7181fdf47847d3b1fe5edb2db5ca264df35c572dd88636cea931b7829",
+    "data/maps/Route101/scripts.inc": "f909eb0c85c77bded18884b3a9c3ce59acd3308d2a545e2a61ea434246e5d2d5",
+    "data/maps/Route103/map.json": "803fbfacb2d460c5fe762e8c6fdf9d968087ca2808d75c3bc7f735c06f72e7e3",
+    "data/maps/Route103/scripts.inc": "d27a7b7d27585e23295d5ca3775bdd06377afa67a1782a989f8aa8f049bb3d0c",
+    "data/maps/map_groups.json": "66db529ba89fa6b83bc4eae50e6d04fd86fba916a210a3ca650ef37e4486f197",
+    "data/scripts/helix_content_expansion.inc": "18ec9e2d0845f33fde34d1f1f1102d332b81676ddcd6e9a739777b60ab23262a",
+    "data/scripts/helix_dynamic.inc": "2c2445296339a12286a930a9c1ef86327a04d288245e95b0963e2332b1a07446",
+    "data/scripts/helix_expansion.inc": "766e7ba909773408bd3b8e7310ba741b1edaa936ba696a4fcd1787220da9b9b3",
+    "data/scripts/helix_expedition.inc": "c7e5dc046bbd9382db7ee4ec25a78d5816972ae3102a54afe5fdfc2b30622f80",
+    "data/scripts/helix_interview.inc": "9abe8959a1d549c989739a8f8b850d6f027bfd4129d4688239ddd173d775efd4",
+    "data/scripts/helix_jev_projects.inc": "040a19ab3871e8358a01e9e0db20581d16e143d86d1fb2b870fcda465bd56d42",
+    "data/scripts/helix_lab_items.inc": "0a99b5feba9ddaccd42a0ef931489151d232ffb3382d7a84c79224bb6cf50e69",
+    "data/scripts/helix_practice.inc": "a69be12231d1cc63a1628ee4bed57951b9c25452c848d45b38578f48dd76384d",
+    "data/scripts/helix_quest.inc": "14904ee94490d7ad496486aab67101382f7c4ad07205a1dbe91f34d3af791bb7",
+    "data/scripts/helix_region.inc": "0c7d348cf640fa8cbc6660c607c9c40e977f984317ff54a33e768ac88a59ea28",
+    "data/scripts/helix_tactical_training.inc": "912ec247f2a1a8f45b9fd2bdc223dbcd79d74287404394f0fc034ee5173e9e60",
+    "data/scripts/helix_universal.inc": "82bfaead5804a136e7bf2e65fb66fc896d128d356c5983a3368ce88c021bf66e",
+    "data/specials.inc": "e5de70b871f0e77818c7498c1a2459098cc8df11b305fad524946fa2a4f2faf8",
+    "data/text/birch_speech.inc": "fb83ae4fe23dcde6099747e647b8c753a7d5480d2f97f01e927dff4afa823e7a",
+    "graphics/aurora_title/coast.bin": "1ddb8034276e44ca05fce9f5fe298ab3bd6edb41c5da1d065b6ebeee2bc15c58",
+    "graphics/helix_generated_title/night.8bpp": "5bddf3b501d7a55e95ff1b31efd248f501990f9f3032ed47acdfe728831ce5bf",
+    "graphics/helix_generated_title/night.bin": "1ddb8034276e44ca05fce9f5fe298ab3bd6edb41c5da1d065b6ebeee2bc15c58",
+    "graphics/helix_generated_title/night.gbapal": "7f7c1b3c748a692cc299c796c921449db6d9850fb76dc2c63d9d1ab7184e1ac6",
+    "graphics/helix_title/night.bin": "1ddb8034276e44ca05fce9f5fe298ab3bd6edb41c5da1d065b6ebeee2bc15c58",
+    "graphics/helix_title_sprite_frames/frames.8bpp": "b10061eeff698a0ed5519b5dbd6f69acdf86b5c9f326698127327fc231925b2c",
+    "graphics/object_events/palettes/signal_beacon.pal": "61daf81e0fc140b2e6e98f19474dcce93be21881b66d9be8818bbb2726f5189a",
+    "graphics/object_events/pics/misc/signal_beacon.png": "9c8b95b767f35f6a096e48c8acddff418f5ecd5e62e811cf5546264d674bbea7",
+    "graphics/pokemon/aurora_family_one/back.png": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7",
+    "graphics/pokemon/aurora_family_one/front.png": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42",
+    "graphics/pokemon/aurora_family_one/icon.png": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999",
+    "graphics/pokemon/aurora_family_one/normal.pal": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972",
+    "graphics/pokemon/aurora_family_three/back.png": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7",
+    "graphics/pokemon/aurora_family_three/front.png": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42",
+    "graphics/pokemon/aurora_family_three/icon.png": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999",
+    "graphics/pokemon/aurora_family_three/normal.pal": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972",
+    "graphics/pokemon/aurora_family_two/back.png": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7",
+    "graphics/pokemon/aurora_family_two/front.png": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42",
+    "graphics/pokemon/aurora_family_two/icon.png": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999",
+    "graphics/pokemon/aurora_family_two/normal.pal": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972",
+    "graphics/pokemon/helix_child/back.png": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7",
+    "graphics/pokemon/helix_child/front.png": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42",
+    "graphics/pokemon/helix_child/icon.png": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999",
+    "graphics/pokemon/helix_child/normal.pal": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972",
+    "graphics/pokemon/helix_founder_one/back.png": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7",
+    "graphics/pokemon/helix_founder_one/front.png": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42",
+    "graphics/pokemon/helix_founder_one/icon.png": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999",
+    "graphics/pokemon/helix_founder_one/normal.pal": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972",
+    "graphics/pokemon/helix_founder_two/back.png": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7",
+    "graphics/pokemon/helix_founder_two/front.png": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42",
+    "graphics/pokemon/helix_founder_two/icon.png": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999",
+    "graphics/pokemon/helix_founder_two/normal.pal": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972",
+    "graphics/pokemon/helix_rival/back.png": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7",
+    "graphics/pokemon/helix_rival/front.png": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42",
+    "graphics/pokemon/helix_rival/icon.png": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999",
+    "graphics/pokemon/helix_rival/normal.pal": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972",
+    "graphics/pokemon/lumifin/back.png": "d470ac747af0de95ced0e54a82057ad2a09253c8612d4b79a90bdc5104bbe2c7",
+    "graphics/pokemon/lumifin/front.png": "e6fab961d72317199e67540d1c0f054d8284c9e76775f1bdc99fa9d1d57dbb42",
+    "graphics/pokemon/lumifin/icon.png": "07e2335117ce6c04b808a69d48f0f138dbca4f28ff8d87d6b47eefe935622999",
+    "graphics/pokemon/lumifin/normal.pal": "b4bc4c020a827e297b106aaf566b1391dbf04924755820819793152cd3eb0972",
+    "graphics/pokemon/lumifin_child/back.png": "2fc6e2bad4cd21e86655e0d02669e838f3350504e9dbcd6507ce26c804c4febb",
+    "graphics/pokemon/lumifin_child/front.png": "55d91d83b3ddc5510b31952722c9c2ce57e5eb743d6fd9a77b356a2af77668f8",
+    "graphics/pokemon/lumifin_child/icon.png": "c8d23856ec21292864e2033043f12007c7a061966ae7cb6d4c06b7e3c94244fa",
+    "graphics/pokemon/lumifin_child/normal.pal": "c64f435db1e90025f95b4af2a0e6b64330d74b532b3c5081175272c66696a305",
+    "graphics/pokemon/lumifin_child_edited/back.png": "47efbf45169bc00969c2f54ee42cd5813135c566a1efc2d20c1f2f8d9baaf83a",
+    "graphics/pokemon/lumifin_child_edited/front.png": "b0116e30f0b6c5a3f2b96fd407440f3145a7f2dedb1eca47cd6eff0b4d3f68d2",
+    "graphics/pokemon/lumifin_child_edited/icon.png": "61bd998383c54961e3972a9e14a2a09dd19e9e4ed34be518d205e506cfdd2f61",
+    "graphics/pokemon/lumifin_child_edited/normal.pal": "c64f435db1e90025f95b4af2a0e6b64330d74b532b3c5081175272c66696a305",
+    "include/ai_bridge.h": "ac0570782ae3cd74649bb27c9b8fab6b2b20302d3b4fb79c9c249489eb868e7b",
+    "include/aurora_adventure.h": "20f287190ef65f8c7659fef58d96acf85a6f074255af19bd0c055bedb7572f0a",
+    "include/aurora_combat.h": "23db5625305e503118bca9c0a2b3182513de38a0d3c8cc886c2632ac9f4e8241",
+    "include/aurora_individual.h": "c3ca2d3666f3b89269080370f1b51bc7d53bd58aae69a91917e0d6afcbc6f09b",
+    "include/aurora_roster.h": "9b953155de2b3d82c6a1963910fba5107af9a13855e175453c5ffef8e49d491a",
+    "include/aurora_title.h": "646bf2d8de58ff913726294145080ef86540dc0b41b0fd56399f9f355e5eb6be",
+    "include/constants/ai_bridge.h": "161e71333afaad4f8f7e560e4b2228b96e890eb4d4be8bf932a9341876439f0f",
+    "include/constants/aurora_adventure_content.h": "917825ac0cefd5068a36c28cb4974163d5ba72a048a287873b03b89a5faa9c6e",
+    "include/constants/aurora_individual.h": "347641da91f47707f3929d0bb2494bceec87fef2249ab7042dbc3c1f63b97d04",
+    "include/constants/aurora_investigation.h": "ffd0e9ced1c69d58f74c3d1408d0e7c6105d40eeb487455243b6a7f1496f1336",
+    "include/constants/aurora_roster.h": "fbfb45decdbf6446ae18dddd01053e6ceab31ba5efec136182511087b998b8b0",
+    "include/constants/characters.h": "3e8cffa6ed555c6eafc9a613cec61e444d90e4cbe9e690d12f5ea1eb1e771065",
+    "include/constants/event_objects.h": "b903cf8d09470591995f9bd26c8378d0e3f651b8f2016d084fbf38d74ec6cb50",
+    "include/constants/flags.h": "5924420963e8580bd47513939cf55948ffb4fc0999b236d29eb3f7f3ffbe48de",
+    "include/constants/helix_genesis_content.h": "b9f16cd6839c875f7459ccde224afbad3f43d88c3ea99d127094ec249dd45e5e",
+    "include/constants/helix_public_fixture.h": "063fb85e4a1c9c689802d59dc61abc18ca022655aa71a5d61475324f732ae9c5",
+    "include/constants/helix_settings.h": "bb3d8052b47045cd6688a29beb68e68df2cade08d709b365d892a41dca5aeb74",
+    "include/constants/items.h": "7f0a8037e9632750e86834a83fcff08a4652db551c17c85a2e2725d933ecc6cd",
+    "include/constants/opponents.h": "4c4240edacdb0e564083bd2feb0f1144c7b14d0c649693c98560fa8bf06553e8",
+    "include/constants/script_menu.h": "54bf94d90e29947401b5d11f384d7efda1f545c5e64665afbf10d05e2478d020",
+    "include/constants/species.h": "0cf8bc9ff3932187785baf35f47da4e5e495af1cb42509b21c041b5aee6fe09c",
+    "include/constants/vars.h": "7b49d8342765e5313246ddb39d0ddf795727400d25d4cf438c96a3e5c436ec0e",
+    "include/global.h": "f674bf212d4f7ad0d4a824c85625061abafb737d116103337d9a97415b9f4dbc",
+    "include/helix_content_expansion.h": "8e3cbcfa7eb57c7d8695d23960dbc3875fd474a352f60811350e68ab0a0166b2",
+    "include/helix_content_storage.h": "f7194459554547b88d2c106856fbbc115e470c07af924bc135525a9bb8081e25",
+    "include/helix_decisions.h": "b0ba3dc1ad301e43e51ba02c9c088567b256edea6c489c2fe82fdcb657035fb4",
+    "include/helix_dynamic.h": "d75906adcb0aeb6eda6cee2f8a89e669dead1f579003204cd62a79e78516de5a",
+    "include/helix_dynamic_history.h": "fed432f852e8d6d75777ec994e586cc77160e989f298fa38d0e112ac77962abc",
+    "include/helix_dynamic_inactive.h": "e630640c937023305682f6997a8d4ab5975437e48641de7545cd369c1101ac4c",
+    "include/helix_dynamic_successor.h": "7b7fc95dc1a930217788e814aa8808d27e8977446760d4998b394d6d19c7f9bd",
+    "include/helix_dynamic_training.h": "e93664ed1fbcfd56be327af4cd398a6f2ba7da375974718ce1eb85a1d440ad61",
+    "include/helix_exercise.h": "c110182019e9372a0de9d33a6834c4161048196fb125de041d6eaca4d7402a6b",
+    "include/helix_expansion.h": "b18cced29a876b9a0608c14da0194322dcd472bce030ed95b9888e03c3cd33bc",
+    "include/helix_expansion_data.h": "38733274092ed1b775b5ce54ab747f3a7569de289a4a6da42acc0b94a4344160",
+    "include/helix_expedition.h": "20f2be79a8f8ead64e930d8dd68905d09f02959cb7d513776700b6a3b148f419",
+    "include/helix_field_decisions.h": "977dcfa59804c18b694eeb8c63638b4f95e4b66e3ab4d89f30287a2fd057e4af",
+    "include/helix_font.h": "be72c3ced94f76830c498fe2eaddcde827d64e04072b0b4f45e284fa12620e40",
+    "include/helix_forecast.h": "9a4a1d23c832a9636fe1b40fbcf48689fa692433aa61a42d2108e1b14823e062",
+    "include/helix_genesis.h": "faffcae338a1f025a485e18d25f416b20b90800160e0834814f93df372eb890a",
+    "include/helix_indicator_model.h": "8a364be9365711b4374b5ffedc87e9adb3b5ed16ce65b5cbf301348c2e64203c",
+    "include/helix_interview.h": "00786db466c32f06a9436db76a04c6faa6d88aa51c23aa89c3cd47a881087071",
+    "include/helix_jev_projects.h": "11ecb6cd176cf63b6f69c6f8c923969daff05cba63f37d227ad423500a6128ab",
+    "include/helix_lab_bridge.h": "f8332f072f0a92df5e827e11b3452ed562af0ad3f5904d0ed0fb37e3ded27ad8",
+    "include/helix_lab_items.h": "b4d22325a4486dc834148f79aec7b94f41443a37da931b78b73545569b805c49",
+    "include/helix_locale.h": "1c155b76016ae35dfa9eda7e1ea1346c775542ddd4905bccc34a0cf4d4486545",
+    "include/helix_npc_context.h": "5c2d38c30bd3e9775950a1dfb64bd771c8a964866207b92bb1d24aa39c527893",
+    "include/helix_opening_locale.h": "a56b1a296b4a5619a4a86e31ccae2186c62d01d826336fd4193cf8e3f57adecc",
+    "include/helix_opponent.h": "a0bfe7b007eb9e8e062dcf18893004e93766ebf5a4d3cce118202dc70e277e58",
+    "include/helix_party_locale.h": "8901a2318512c4b870688520a6b21c675f312aa8161d4926183ae57bcda5d9d5",
+    "include/helix_pokedex.h": "b51abac782f1f76603a6c081247d5990411d21b1fc55e51768aa7ad58618d295",
+    "include/helix_pokedex_locale.h": "c9a68301ba669274fe940a108a43f7c5cc9069e84b0b685ae4bf51f15e7d0322",
+    "include/helix_practice.h": "0dde16877be4febb20287577012996579d88269204826b8c3c9de6e74604a499",
+    "include/helix_preferences.h": "a5128563b8605a2d96f3d3293abd29fbacd762a0b24bde9cc483990fd7bdfeca",
+    "include/helix_quest.h": "aab54a34be5009494ce809e7291482f68955ae402940644b4afc87c835fb39c3",
+    "include/helix_quest_choice_page.h": "cf143e88a5a84d7292c3bf19f7bb0d0e2c538e944440ccd243a0138a1e2baa29",
+    "include/helix_quest_program.h": "28db6917ea54631ba2cc7c65fd7eea05d88a69897fad9a00f3a2744c3c7982ba",
+    "include/helix_quest_successor.h": "f50138f5dec923eb02f301e67cf8ae95c8c5fc0237055ef7b464697e34c20a7b",
+    "include/helix_region.h": "2116458364f8a384c861413be5c0106de45f6c72a85892f59b7853618267f324",
+    "include/helix_replay.h": "4801e429e3f96970b3830ee3a7a3c9a01752ce5a12855cbc07aa445eb782354c",
+    "include/helix_settings.h": "5e4630848f1f8aced25298d5c0cad09b72eb44c4b25b0c4a452f520319f9903e",
+    "include/helix_signal.h": "0b10935e163ba3a2f9e68b883ec644d98bc2aeed564c21d57f0a7ef0bfd0e3d3",
+    "include/helix_summary_locale.h": "47b032eafe02140f3bf9634b7e66e2146760faeefd8fd65d2095b70b1e9c4811",
+    "include/helix_tactical_policy.h": "fe52ebdfad476b70b1871be68990b7ab5c19229106014c4fc505042a08545b39",
+    "include/helix_tactical_training.h": "c9cccb66bd0061f0f05a7a7f0bbffdcd545739dda1d888d176368ce96ddb2712",
+    "include/helix_tactics.h": "b0c038dff53a05b40bafe7dbb0b68926fe90f22ce282423995facc3c330c5f58",
+    "include/helix_trainer_card_locale.h": "a1f2a330d3918cd8365c8c8b469bc2a462a539eca58e8ad19f4f68fe9acf43c2",
+    "include/helix_trainer_extras.h": "84324537011654c2c28e8013134374b8a421c0774c02b01108aba76f94f4527c",
+    "include/helix_training_data.h": "ea4570fd03e9f631c7a3bbe26fa9a2ab5998bf62cb47436941349b8d833e783a",
+    "include/helix_type_locale.h": "8a463e8aca38d3ae87db89117a3a3f2dba0ef63e1c14166ea37f62ca2b1691c0",
+    "include/helix_ui_locale.h": "f24ea29a24edffca79b147a9ab99de202956f7dbc9f256b8200e432da670010b",
+    "include/helix_universal.h": "c0d74c6987fa70d0930f144de958eae71d232da78e0c3b89b7692a8e5ec4096a",
+    "include/helix_universal_types.h": "da297215ecf29d895e173d5605cb0b7347072bd53538563173f69bd6d2642397",
+    "include/pokemon.h": "c6b3dbd4d1d2a8323eca6dbf37f9e8c2aa2476bc9dd72140b5769a965dae5248",
+    "include/pokemon_birth.h": "eb3c022cd5a67edfff872d3feb849f0adbb55366e6b271063d3f5636bb45f6ba",
+    "src/ai_bridge.c": "8e5fee0a70fc1aa5259ca7881b638bdb90ba31121bd8e953f07fba45c766c409",
+    "src/aurora_adventure.c": "fcf909c34fa2471fc886199add69d034bf24508a3cfea35757cf66fade7a453d",
+    "src/aurora_combat.c": "66da3923e2427f04cac316344094baf5c8c97cb63bb13563e4346308224b7cbe",
+    "src/aurora_individual.c": "31f4309c0e2c06d49edefe54fac6d165b67e4fdbc67ee54699728467f0fd39fb",
+    "src/aurora_roster.c": "07dc7f07071548457e9fe92c7fb66e4abd780f3cd77540d5adc28fadbbb9704a",
+    "src/aurora_title.c": "dd773515ac3a75ddec770095b303d9cadd311728ddb75f3c98fc7b26f27c894e",
+    "src/battle_controller_opponent.c": "8deedd853baf3a7d79dd6a8ee2dfd717b25ddea5c429afe1f2cbb170dfbad444",
+    "src/battle_controller_player.c": "553030b06bbdfae7aa9db2cdadef027903aa8949cf915ad0f6f944b744d6e50a",
+    "src/battle_main.c": "bcbc105b55bf24702f42f20f963824c8ee3b871fab078bc8ae2476f4d95afaa6",
+    "src/battle_message.c": "c4aaa574d0a683538b5a0f1e416d32c2b07bbc102dde68e6ddb8463e5d68f97e",
+    "src/battle_script_commands.c": "e768c231af6852a349124ffed082eb335eff67303a10faedb073f7c913e4ee74",
+    "src/battle_setup.c": "0f27df28b6407747636418e5d579fc50afc1f8bd28e56119a471f8e61bc0e472",
+    "src/battle_util.c": "7525f522822a2dc03ebf98ee3ae561da58c8bd0c7065b00525cb4958efdbfaee",
+    "src/data/aurora_individual_art.h": "316c634f2cafe705d5ec42b561c567e0cf0dd12198c387bf19bb4caff4b91a69",
+    "src/data/aurora_title_lights.h": "cb624874014a949a947c0d1b14a4b605def67a49369565e5d1e87f4c10ed9f10",
+    "src/data/graphics/pokemon.h": "4ac736bf6959b0873e958e5cb9b32ec7a1af2a5f7a31a17dd5263b19e895da8e",
+    "src/data/helix_generated_title.h": "fd59679cd0cd08145e045f53015f30a05eb9568026b7a18f19def4791e860fe5",
+    "src/data/helix_timezones.h": "dc50ab9189749dfd336bfa1b69cb2293eba62fbebbec8ec334de158290c8cf21",
+    "src/data/helix_title_lights.h": "8bdd890bbfe84ab7f93819916e6b46025177ec30623324ce2563823621ad7434",
+    "src/data/helix_title_sprite_frames.h": "5722b2324e558fe0f9e74357d53e81dadd9f9913a55907d0cc58d3e59f2b5f9e",
+    "src/data/items.h": "3a87ab18083349ebd84181ac5a0b1720ef6bed5a750d6c33dcd36364062232b6",
+    "src/data/object_events/object_event_graphics.h": "514ebf783f6bf0f35ce865889c8fa9dc7ac3c2ee15621d80203c430ca324eb6b",
+    "src/data/object_events/object_event_graphics_info.h": "4ac0b5af63c1c7a520444a769b741f079c7c29fb5b42d3f56f77050990f2caa6",
+    "src/data/object_events/object_event_graphics_info_pointers.h": "dd88dde87ecf1e6cc30f33a9dda75128399d1ed14c3c4933caaca4ba81d6faf3",
+    "src/data/object_events/object_event_pic_tables.h": "3ac18d45bc921b6dfb173639a0214e5c428dfaf82d5535cd96d7a014e321e069",
+    "src/data/pokemon/species_info.h": "afd0959173b0355300e8cc421b68eebe0f36428b987d8e32595ea4efb73f6ae5",
+    "src/data/pokemon/teachable_learnsets.h": "46f887399c541b27afce31c7c315151618720ae9afaeba9d34deeda82b30888c",
+    "src/data/script_menu.h": "e3f5e989dd545df7fc8d3ce3ec8c6a4d9586774c692375b1dbbc3fd2670a42f6",
+    "src/data/trainers.party": "dd9aa118f3cb347f69d261c6cc8d96cefb9910993d640a916fa0ea51006a62c8",
+    "src/decompress.c": "51075dc5e9afe94abd018f650d2345c1df511916618270b9f32a57dcebb44e48",
+    "src/dynamic_placeholder_text_util.c": "e8cb7b672edd2f4ff0ae11ffcd0c3d2132e0f3faf8b7d7d69733ce39ff76f700",
+    "src/egg_hatch.c": "3ec0466bf5009dab5617262fb9a592a2da46d4920cc4b9bb2bdbef346d528209",
+    "src/event_object_movement.c": "dbeac89829bbc6be274e1d7c56a90afdb395dfa21c9d0c76bfa7176d0c624510",
+    "src/helix_content_expansion.c": "8bb5dce119f5f389132a6ab325ce20cf686201cb1cfd22cb5d6b790a6f0e0bf5",
+    "src/helix_content_storage.c": "bc69386dead21db8bb372a315905b0d9c8e2a7408dc9daed8cc231ba2319d9e3",
+    "src/helix_decisions.c": "3b73e3ff376cea664497a0cbb8e23b7a0d3a62fdf5a3cf7d2260d909b1805250",
+    "src/helix_dynamic.c": "3a4ff0faa54e7f0c0376dc3a12a7d61c2e1381f59afc656ceda05a3022b86d99",
+    "src/helix_dynamic_history.c": "c4734f77e82c1f3aa135f19e5ba15bb7b71400f5a400df8c33d5ba69dd24f8aa",
+    "src/helix_dynamic_inactive.c": "2a61cb9fb393f6f0b6134cd88aece5fbd2b6e416d51df14ced199730b3b18711",
+    "src/helix_dynamic_successor.c": "2fa91b9f281edca86c95a52524c0b87366aad270b8888c52e5785102822fbd25",
+    "src/helix_dynamic_training.c": "f957ee01c3a964d246f9c4cc366762d52cec08b142abfc6f990765fe95600402",
+    "src/helix_exercise.c": "c86348889362d4450b4ad43e886db16ccd71258fdee80e470685d0b2cc64c22b",
+    "src/helix_expansion.c": "c51558cd86ed016654408eb4e60665d0e8fa4bd6b83017fe3bf740da856addf2",
+    "src/helix_expedition.c": "fedea41f0434290860e58800743b1a36c82fe12a826c179f3de532c8bba14585",
+    "src/helix_field_decisions.c": "13b2c41ef8feff37b9bd5e3413eda01ba401c62c16ec4791c31a11d0e18fbbfe",
+    "src/helix_font.c": "8c114888beff893ecf6768b2fb25dd03eb9cc9065ed99f557dce479373cc34a6",
+    "src/helix_forecast.c": "0461d85b57c0f4af1c1ea6f5e68ca2890ba391f51764a5d595c538e68bbf5e43",
+    "src/helix_genesis.c": "85aa3888dff02c1445b0fe55307e4090e3b7e447e0e06888ce5b5bc772b62d79",
+    "src/helix_indicator_model.c": "0cc3052a636ad96aaa53b33476d1af70c2ea55a7f78660ec69d39bccc6f6c65d",
+    "src/helix_interview.c": "543611442347cfb58bd0d53e97c4992dbb21f795ff66e19ded99c583f34a2b11",
+    "src/helix_jev_projects.c": "7be0ad65cc8dd3ba8ca817c3ce65f2ade745272f145fcdecb35a6fd3e97f700f",
+    "src/helix_lab.c": "33818ef5bd4ad6cb530864bbfc9e2e4804aacdfab1114bd1840bf9b126f9f7bd",
+    "src/helix_lab_bridge.c": "9681c8e0156f0752f2f7421cffc26c5b1e9615036e863fa96fcb6143753c1f31",
+    "src/helix_lab_items.c": "c1d478a801592b6e28b58d9aa326a6276d83f872729d4960725a9dc56b86bad7",
+    "src/helix_locale.c": "339f70185fafddbe248fdfe66d379bd0571f0923df7baabb052a2a796c434b21",
+    "src/helix_npc_context.c": "d5b691ecefcb1f347a31af7a1d4b10a01ab03ff8bc602cde54e7c87fe4b1be75",
+    "src/helix_opening_locale.c": "a9fc0a289f54b78cca2565a06c2d4cb3ea73fbadc906f23d16f9081a642903fe",
+    "src/helix_opponent.c": "3c494e0d2e0d57910de5c0c4bd1af65c6346d32f70afabdbb6690d9649f64dd5",
+    "src/helix_party_locale.c": "a60be241f5e9ce96a9182badbc1aa8097fead519f9bf7e2cd19ca087b46969de",
+    "src/helix_pokedex.c": "86596b647fcdf94f2d65ee09b0715a60a5b7bbcda4692989299b97c4ea9c8ee0",
+    "src/helix_pokedex_locale.c": "afc90d94197b4313006d1988c6d0846ff3e6ba74ae3262d466124f34162b9d47",
+    "src/helix_practice.c": "5576eeec6894c7d3a36e6aff7fb67877c89c0760191668afafbc816ced1c65c1",
+    "src/helix_preferences.c": "a6ce163d61cafd310f2720920903e7dca8496b0548f007d89a7725995f6fe149",
+    "src/helix_quest.c": "c824c5bc562a88017078e19ff14a3db6eb019b1d696bf4ffad2036a0f96c1895",
+    "src/helix_quest_choice_page.c": "52e1213054139124094aaba25b9f1b6b5c7121196ce078d1062be5e2a6e907be",
+    "src/helix_quest_program.c": "7a8231e37a67bbcc35c6fcef859e16d44aed7873c837638719fb8bf85c202b40",
+    "src/helix_quest_successor.c": "ae2644fea9ea6e4940b5f2addd78ba76475a4d381b824a9f1924523a8876f91b",
+    "src/helix_region.c": "0cf1ff4efbe1cfab15ac1d79c92d9cb126037a94e32b6e7fc422ba43d09b8a7b",
+    "src/helix_replay.c": "9407cb1d0780ef108a606bbb5889e3d490665003e0b581d0daa804698c97a6a8",
+    "src/helix_settings.c": "614c4703c901d92d3d2f081f101d69ce606961a57a2022171e2ebc5394ad47e3",
+    "src/helix_signal.c": "993fad82b898c40ee842c6a29eb09d11412571c74251a8e3ce298ecc357d9bbd",
+    "src/helix_summary_locale.c": "5473d8f09aa69d8118b09657203b89d0c3b4d5ebabd849e4ef4cbe345e0665c8",
+    "src/helix_tactical_policy.c": "90cb1072aeae0f6d2f233d7dee04220a44e80695f75a7aa4d5a01a57453a943b",
+    "src/helix_tactical_training.c": "daa2a269d02252c7a73bcf62e254688429372d69ec8a55c7cd327b1c644a99d7",
+    "src/helix_tactics.c": "11a59f5e82bacc009f27da867d26741b5688b64034c6b49edd87c13e4d937f52",
+    "src/helix_trainer_card_locale.c": "9e3da1e046111849dd182760f4285a5917883593ba83fd707e3e7dace9f72525",
+    "src/helix_trainer_extras.c": "39f86f5d6f690527d2bf2c3118682532f35aecc88f18c11ef9c24d1ac05cc9e0",
+    "src/helix_type_locale.c": "1a7d5f9ac475541c486c7f39dbda01d11d205b5d390deebeba40939e3779ec31",
+    "src/helix_ui_locale.c": "37fa72d8f643e9478b1c9840014efa2fe0d18d09a8acbfb78e52dfffd68175a0",
+    "src/helix_universal.c": "34999f1b11426e6690580798af285f11d388264e91ba22f388d99568a619378b",
+    "src/helix_universal_codec.c": "d475a73ab3af03b999a0de694a1c58ce613691fbd98ead914dd3175afc8fecd7",
+    "src/intro.c": "8c7172e4208a4070983dc567d837388ed8f6caa02170c4a8274f0126e993796d",
+    "src/item.c": "f581769e61c267bfe0a8e122d48a12829a0c41397a3dc596d8cf07672d3b2bf3",
+    "src/item_menu.c": "6bc80dfd6448f8c4cb8b5cff7cb814e53bfca34657608088cf2274992259ca9a",
+    "src/main.c": "f63bbf8b4cdfcc0ba0a8e1b2968c66f01fab2de973f89b1232c11a35d6010557",
+    "src/main_menu.c": "ac5fb3d12c8142eb33200c2f4b788a86c3e24c9a877eda792b27b2464fcde5ac",
+    "src/menu.c": "141f9270170156163df7a936a96efccea1d30b2e539e554a2389315eb33e963b",
+    "src/new_game.c": "3c2a262b18d96a184d6c356ea6d5c07c0b71a1e5e3b249c28990dcf0e9714e05",
+    "src/option_menu.c": "dc22189ac32ad74915d0e3f3a7d41300672cf9c8ae597a9866278a5050374bfb",
+    "src/overworld.c": "feb5d621232d528a0b5dbf871fa2ec2e456fe9756b2f40d5f1a458cc40920e01",
+    "src/party_menu.c": "c4e92ef98572a934ab1b914c86af499463b7a2ee3a5bdf2b765e183a1dc4b521",
+    "src/player_pc.c": "20848b94bd6935f6079b5da58d75ff40068107c3abed3b0ead38955515636e1e",
+    "src/pokedex.c": "115c3b14168a55d19b31024a0447821e2f0062d48e63d6d7c4f01b533a02e0e8",
+    "src/pokemon.c": "34de007d2c5d20f43e7bd6e8c8b363c5db800f3d51f1f90e199fa94125ec7e63",
+    "src/pokemon_birth.c": "6bd2618b66aa74a7fccdc51bfb62c3e3a0692b932ebd8fc51bbe0676a9865077",
+    "src/pokemon_summary_screen.c": "c50ed5bd1d565ec4cfe03fdc29b4ffc04c5886dec78705b98575148f8e6be5bb",
+    "src/region_map.c": "6b7e07e265e66865f709799b91e9c8cd23c02b26d888a20bd9015defe5405c84",
+    "src/save.c": "1cec9c7439a52eeb3abd0409d9b635acf033da19da34dd3a8510adabdeebbfb1",
+    "src/script_menu.c": "1fdeeb7f0e22754f45f089448766f9508f01e62ae9a3677b8ce9e4273536e57d",
+    "src/shop.c": "7de8f8429c697b4f51efee951514518d4af17d1c088e78ba118ee1dcadfb5806",
+    "src/start_menu.c": "6fb3436a90d706c9759437487720e2b168a8b8a1094da40df47dd302365023b9",
+    "src/string_util.c": "5a5738b4f8821cc146f659a9825d4d1b63be07d9eeda82dadfa1d049352af086",
+    "src/text.c": "6bec951b053c1f440e0f4210eb51a6930061c50fca94672a9e73dad86e29befc",
+    "src/title_screen.c": "50948b2807da27bdc635e1c8e99c125be5be0fdd5857d809d14008ac9e0d36bb",
+    "src/trainer_card.c": "47296c88e60890890c01147cdf0cf33bef9303152974a090f77825d6e26cd808",
+    "src/wild_encounter.c": "e87222c3c7b570220b45f04c6318bc702c5869792c832b131ba93817ef9b1939",
+    "test/battle/ai/ai_thinking_time.c": "0d7017a0c4da95b1ce565d444c2db014bbb251a19d81ebd52b7dfa4ef93faf0c",
+    "test/save.c": "0b7844952cc62ce64bb0f46796d341060fd7ad767012d2c4db2791688e649a62",
+    "test/test_runner.c": "4a8c8fc14ece1c52856286d4a6d76520314924dde4bf4bbb6085f914c95b16e7",
+    "tools/learnset_helpers/make_teaching_types.py": "1e7ae4e6f177180f5ef76a1784deef0f2077b6ac6df67791fe253fdaeb66ad6f",
+    "tools/learnset_helpers/test_make_teaching_types.py": "30fdad7bd84441a199d55a94688b4b17f69f4935d7bb020675affdcd80bcca38"
+  },
+  "schema": "helix-native-overlay-v1",
+  "source_adjustments": [
+    "Private identity and profile constants replaced by existing synthetic public bindings.",
+    "Founder/adventure packages disabled.",
+    "Only previously reviewed public graphics reused; accepted package artwork excluded.",
+    "CI/operator handoff not exported."
+  ],
+  "tracked_patch_paths": [
+    "Makefile",
+    "charmap.txt",
+    "data/event_scripts.s",
+    "data/layouts/layouts.json",
+    "data/maps/LittlerootTown/map.json",
+    "data/maps/LittlerootTown/scripts.inc",
+    "data/maps/OldaleTown/map.json",
+    "data/maps/OldaleTown/scripts.inc",
+    "data/maps/OldaleTown_House1/map.json",
+    "data/maps/OldaleTown_House1/scripts.inc",
+    "data/maps/OldaleTown_Mart/scripts.inc",
+    "data/maps/Route101/map.json",
+    "data/maps/Route101/scripts.inc",
+    "data/maps/Route103/map.json",
+    "data/maps/Route103/scripts.inc",
+    "data/maps/map_groups.json",
+    "data/specials.inc",
+    "data/text/birch_speech.inc",
+    "include/constants/characters.h",
+    "include/constants/event_objects.h",
+    "include/constants/flags.h",
+    "include/constants/items.h",
+    "include/constants/opponents.h",
+    "include/constants/script_menu.h",
+    "include/constants/species.h",
+    "include/constants/vars.h",
+    "include/global.h",
+    "include/pokemon.h",
+    "src/battle_controller_opponent.c",
+    "src/battle_controller_player.c",
+    "src/battle_main.c",
+    "src/battle_message.c",
+    "src/battle_script_commands.c",
+    "src/battle_setup.c",
+    "src/battle_util.c",
+    "src/data/graphics/pokemon.h",
+    "src/data/items.h",
+    "src/data/object_events/object_event_graphics.h",
+    "src/data/object_events/object_event_graphics_info.h",
+    "src/data/object_events/object_event_graphics_info_pointers.h",
+    "src/data/object_events/object_event_pic_tables.h",
+    "src/data/pokemon/species_info.h",
+    "src/data/script_menu.h",
+    "src/data/trainers.party",
+    "src/decompress.c",
+    "src/dynamic_placeholder_text_util.c",
+    "src/egg_hatch.c",
+    "src/event_object_movement.c",
+    "src/intro.c",
+    "src/item.c",
+    "src/item_menu.c",
+    "src/main.c",
+    "src/main_menu.c",
+    "src/menu.c",
+    "src/new_game.c",
+    "src/option_menu.c",
+    "src/overworld.c",
+    "src/party_menu.c",
+    "src/player_pc.c",
+    "src/pokedex.c",
+    "src/pokemon.c",
+    "src/pokemon_summary_screen.c",
+    "src/region_map.c",
+    "src/save.c",
+    "src/script_menu.c",
+    "src/shop.c",
+    "src/start_menu.c",
+    "src/string_util.c",
+    "src/text.c",
+    "src/title_screen.c",
+    "src/trainer_card.c",
+    "src/wild_encounter.c",
+    "test/battle/ai/ai_thinking_time.c",
+    "test/save.c",
+    "test/test_runner.c",
+    "tools/learnset_helpers/make_teaching_types.py"
+  ],
+  "upstream_revision": "36f5cf6271c382d4dc161ba040dd1dd3bc8b2a7f",
+  "upstream_url": "https://github.com/rh-hideout/pokeemerald-expansion.git"
+}

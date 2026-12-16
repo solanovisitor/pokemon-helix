@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "quest_id": "helix-wayward-sign-v1",
+  "revision": 1,
+  "status": "host_prototype",
+  "text": {
+    "offer": {
+      "en": ["Guide: This arrow points away.", "I want a route people can read.", "Will you check it with me?"],
+      "pt": ["Guia: Esta seta aponta errado.", "Quero uma rota facil de ler.", "Quer investigar comigo?"]
+    },
+    "declined": {
+      "en": ["Guide: You can come back later.", "The trail stays open."],
+      "pt": ["Guia: Pode voltar depois.", "A trilha continua aberta."]
+    },
+    "accepted": {
+      "en": ["Check the sign and the post map.", "Pick either place to start."],
+      "pt": ["Veja a placa e o mapa do posto.", "Comece por onde preferir."]
+    },
+    "clue_scratches": {
+      "en": ["Clue: Scratches circle the ring.", "They do not prove who moved it."],
+      "pt": ["Pista: Riscos cercam o anel.", "Nao provam quem moveu a seta."]
+    },
+    "clue_guide": {
+      "en": ["Guide: I saw it face the post.", "A report, not proof of why."],
+      "pt": ["Guia: Eu a vi mirar o posto.", "E um relato, nao prova a causa."]
+    },
+    "clue_reference": {
+      "en": ["Map: The post is up the trail.", "Sketch: The arrow has a ring.", "Researcher: I use it for wind."],
+      "pt": ["Mapa: O posto fica pela trilha.", "Desenho: A seta tem um anel.", "Pesquisador: Ela mede o vento."]
+    },
+    "hypothesis_joint": {
+      "en": ["Guess: The ring may be loose.", "A test could check that."],
+      "pt": ["Ideia: O anel pode estar solto.", "Um teste pode conferir isso."]
+    },
+    "hypothesis_moved": {
+      "en": ["Guess: Someone moved the arrow.", "The marks cannot prove who."],
+      "pt": ["Ideia: Alguem moveu a seta.", "Os riscos nao provam quem foi."]
+    },
+    "nautil_prepare": {
+      "en": ["NAUTIL braces with paddle feet.", "The base stays still.", "Watch the upper arrow to test."],
+      "pt": ["NAUTIL usa os pes de nadadeira.", "A base fica parada.", "Observe a seta para testar."]
+    },
+    "nautil_test": {
+      "en": ["The base is still; arrow turns.", "Fact: Loose ring lets it turn.", "Who moved it before is unknown."],
+      "pt": ["Base parada; a seta gira.", "Fato: Anel solto deixa girar.", "Nao sabemos quem moveu antes."]
+    },
+    "ferro_prepare": {
+      "en": ["FERRO braces the upper arm.", "Long legs hold it still.", "Release and watch to test."],
+      "pt": ["FERRO apoia o braco da seta.", "As pernas longas o firmam.", "Solte e observe para testar."]
+    },
+    "ferro_test": {
+      "en": ["On release, the arrow turns.", "Fact: Loose ring lets it turn.", "Who moved it before is unknown."],
+      "pt": ["Ao soltar, a seta volta a girar.", "Fato: Anel solto deixa girar.", "Nao sabemos quem moveu antes."]
+    },
+    "unavailable": {
+      "en": ["Your companion must be here", "and well to work on this sign.", "You can keep exploring."],
+      "pt": ["Seu parceiro precisa estar aqui", "e bem para mexer nesta placa.", "Voce pode seguir explorando."]
+    },
+    "need_clues": {
+      "en": ["Check the sign and the post map.", "Both help set up a fair test."],
+      "pt": ["Veja a placa e o mapa do posto.", "Os dois ajudam a fazer o teste."]
+    },
+    "cancelled": {
+      "en": ["Stopped. Your notes stay intact.", "No fix was made."],
+      "pt": ["Parou. Suas notas continuam.", "Nenhum conserto foi feito."]
+    },
+    "resume": {
+      "en": ["Notes kept. Return to the sign.", "Bring your companion to test."],
+      "pt": ["Notas mantidas. Volte a placa.", "Traga seu parceiro para testar."]
+    },
+    "choose_solution": {
+      "en": ["One clear sign or two cues?", "Both keep the trail open.", "Read each plan before choosing."],
+      "pt": ["Uma placa clara ou duas pistas?", "As duas deixam a trilha aberta.", "Leia os planos antes de decidir."]
+    },
+    "solution_lock": {
+      "en": ["Fix arrow: one clear direction.", "This sign cannot sample wind."],
+      "pt": ["Fixar seta: uma direcao clara.", "Esta placa deixa de medir vento."]
+    },
+    "solution_split": {
+      "en": ["Low route marker; free arrow.", "Keep wind readings, but read", "two cues instead of one."],
+      "pt": ["Marco baixo; seta fica livre.", "Mede vento, mas pede que leia", "dois sinais em vez de um."]
+    },
+    "result_lock": {
+      "en": ["Result: Arrow faces the post.", "Guide: One clear route sign.", "Researcher: No wind sample here."],
+      "pt": ["Resultado: Seta mira o posto.", "Guia: Uma placa de rota clara.", "Pesquisador: Sem medir vento."]
+    },
+    "result_split": {
+      "en": ["Result: Low marker points ahead.", "Researcher: Wind arrow is free.", "Guide: Read the low marker."],
+      "pt": ["Resultado: Marco mostra a rota.", "Pesquisador: Seta gira livre.", "Guia: Leia o marco baixo."]
+    },
+    "hook_lock": {
+      "en": ["Kept: One fixed route arrow.", "No wind sample at this sign."],
+      "pt": ["Guardado: Uma seta fixa de rota.", "Sem medir vento nesta placa."]
+    },
+    "hook_split": {
+      "en": ["Kept: Route marker and wind arm.", "Two cues share this place."],
+      "pt": ["Guardado: Marco e seta de vento.", "Dois sinais no mesmo lugar."]
+    }
+  }
+}
