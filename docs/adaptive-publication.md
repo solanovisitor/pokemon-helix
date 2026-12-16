@@ -77,6 +77,14 @@ CI checks the root demo, the adaptive suite against a public upstream clone,
 the two publication boundaries and the existing ARM64 container smoke.
 Local success is not a claim that a pending remote CI run has passed.
 
+A fresh clone of publication commit `725ff5e` also passed all source inventories,
+the root demo and network-denied agent smoke. Native bootstrap fetched the public
+RHH repository with global/system Git configuration and credential prompting
+disabled, then verified the overlay twice. The clean-clone adaptive suite ran
+775 tests in 76.522 seconds with the same one historical-source skip. Source
+checks and native hashes still matched after the run. No private fork, local
+upstream mirror, accepted package or retained save supplied this reproduction.
+
 The [Gym connection](gym-integration.md) is a design proposal. No Gym adapter,
 clinical score change, private evaluation access or badge system is implemented
 by this source publication.

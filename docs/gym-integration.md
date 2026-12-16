@@ -40,6 +40,9 @@ qualification rule across its tasks; one easy task must not certify an entire
 family. A hard tier is not present for every family today. Distinguish official
 evaluation attempts, oracle demonstrations and human practice on the trainer card.
 
+Gym runs use a separate namespace from the player's continuing Helix history.
+A model avatar does not replace an existing trainer, companion or saved lineage.
+
 ## Authority and event boundary
 
 ```mermaid
@@ -102,8 +105,12 @@ Build a read-only replay of one public synthetic claims case: enter the building
 read the brief, visit the actual tool stations, show the successful chart writes,
 submit, then display final checks and the case achievement. Start with the
 published reference trajectory, clearly labelled as an oracle demonstration.
-Use the same action stream to verify unchanged Gym scoring and deterministic
-presentation events, including duplicate delivery and interrupted playback.
+Start in a host-side viewer, then add the native display after measuring its
+memory budget; the development candidate had only 444 bytes of free EWRAM.
+Send bounded pages and references to the ROM, keeping FHIR records and images
+in the host. Use the same action stream to verify unchanged Gym scoring, matching
+observation hashes and deterministic presentation events, including duplicate
+delivery and interrupted playback.
 
 Then add one multi-session public care-panel replay, preserving patient identity,
 history, deadlines and wake reasons. Finally connect live public agent runs,
