@@ -1,5 +1,8 @@
 # Bounded agent tools
 
+This page documents the root V18 tools. For the newer executable quest graphs,
+native choices and segmented continuation, use [adaptive/](../adaptive/README.md).
+
 The public host now includes a local LangGraph dialogue runtime, durable draft
 producers, a versioned world planner and a visual asset tool. These produce
 validated dialogue or candidates. They do not install quests, create accepted

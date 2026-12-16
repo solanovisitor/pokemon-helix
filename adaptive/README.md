@@ -24,11 +24,10 @@ Install Git, uv, a host C/C++ compiler and Node.js (used by the coach UI tests).
 From the repository root:
 
 ```sh
-uv sync --project adaptive --locked --python 3.12 --extra generation
-python3 scripts/bootstrap-game.py --bundle adaptive/native-source --destination adaptive/game
-cd adaptive
-make -C game/tools/preproc
-uv run --offline --frozen python -m unittest discover -s tests -v
+make setup-adaptive
+make bootstrap-adaptive
+make test-adaptive
+make check-public
 ```
 
 Bootstrap downloads only the public RHH upstream, pins its full history, applies
@@ -62,9 +61,8 @@ The available capability catalog bounds all proposed actions. A model cannot
 create a new tool, encounter, map, item or clinical effect by writing prose.
 Authoring, admission, native confirmation and saved completion remain distinct.
 
-Next steps are complete public synthetic package construction, exact-ROM mGBA
-qualification, broader failure coverage, measured live authoring quality and
-storage capacity work. The pinned native development candidate had only 444
+Choose the next increment from the [roadmap](../docs/roadmap.md) and follow the
+[current handoff](../docs/continue-development.md). The pinned native development candidate had only 444
 bytes of free EWRAM; measure this public variant before expanding residency.
 Breeding/evolution, shared-world ownership and a market are not delivered here.
 

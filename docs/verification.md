@@ -4,6 +4,16 @@ Public host checks and historical native evidence answer different questions.
 This source kickstart does not contain a playable ROM, retained saves or the
 generated packages required for the full local game.
 
+## Current public status
+
+The adaptive export is on `main` following PR #4. The merge commit
+`6b598911f0db18f473d947aa0964cc696e6d7ae7` passed the `host`, `adaptive` and
+`container` jobs in [post-merge CI](https://github.com/solanovisitor/pokemon-helix/actions/runs/49874176406).
+The [adaptive publication record](adaptive-publication.md) owns the source pins,
+clean-clone proof and suite scope. Reproduce that suite using the
+[adaptive commands](../adaptive/README.md#reproduce-source-and-tests).
+The older counts below remain historical, not the current whole-repository total.
+
 ## Reproduce public checks
 
 After cloning:

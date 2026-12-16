@@ -8,12 +8,14 @@ player-facing characters or permission to change a save.
 
 ## Current boundary
 
-The native source contains prepared quest and laboratory logic. Host authoring
-tools can produce candidates under explicit contracts; see
-[agent tools](agent-tools.md). A generated candidate is not a dynamically loaded
-quest. Persistent agent-directed quest threads and an in-game
-`ask_user_question` capability still need their own implementation and exact-ROM
-proof. The public export does not yet provide a complete playable Helix package.
+The root V18 tools produce drafts under the [agent-tool contracts](agent-tools.md).
+The newer [adaptive runtime](../adaptive/README.md) implements validated quest
+graphs, native choices, persistent projects, segmented continuation and scoped
+NPC follow-ups. Its public source has host/native harness evidence; a complete
+synthetic public package and its own exact-ROM gameplay proof remain open.
+Use that implementation when extending this contract rather than building a
+second coordinator. The interaction and validation rules below remain design
+constraints, not acceptance of every possible generated quest.
 
 ## Intended interaction
 

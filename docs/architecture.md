@@ -12,24 +12,48 @@ GBA C / event scripts ← bounded mailbox → desktop mGBA Lua
                                deterministic assay + local journal
 ```
 
-The public demo calls the assay directly. It does not start an emulator, load a
-save, create a Pokémon or replay an accepted individual's history.
+This diagram describes the root laboratory service. The public demo calls the
+assay directly. It does not start an emulator, load a save, create a Pokémon or
+replay an accepted individual's history.
 
 ## Repository boundaries
 
 | Location | Responsibility |
 | --- | --- |
-| `genetics/` | Pure synthetic indicator calculation |
-| `companion/` | Runnable demo and bounded local lab service |
-| `bridge/` | Desktop mGBA Lua transport for a matching native mailbox |
-| `rom-source/` | Helix patch/overlay and exact upstream identity |
+| Root `genetics/`, `companion/`, `game_agents/` | V18 demo, synthetic genetics, bounded lab/dialogue services and draft producers |
+| Root `bridge/`, `rom-source/` | V18/furniture Lua transport and native patch/overlay |
+| `adaptive/companion/`, `adaptive/game_agents/` | Current quest planning, typed context, memory, publication and continuation services |
+| `adaptive/gameplay/native/`, `adaptive/jev/`, `adaptive/expansion/` | Native implementations/templates and their host harness inputs |
+| `adaptive/bridge/`, `adaptive/native-source/` | Adaptive transport and separately pinned native reconstruction bundle |
 | `platform/rg34xx/` | Service smoke and platform preparation; not a complete device port |
-| `tests/` | Synthetic checks runnable from this public repository |
+| `tests/`, `adaptive/tests/` | Separate suites, run using their corresponding locked environments |
+
+Both source lines remain available. `game/` and `adaptive/game/` are ignored
+reconstructions, not versioned source directories. The native bundles, synthetic
+identity bindings and environment locks are not interchangeable. Trace changes
+to their owning source and update the corresponding manifests; see
+[publication](publication.md) and the [consolidation gate](roadmap.md#consolidation-and-capacity-gates).
+
+## Adaptive runtime
+
+The companion captures bounded trainer/resource/context snapshots. A producer
+authors or replays typed quest graphs within the installed capability catalog;
+independent admission checks all paths before publishing immutable payloads.
+Native code presents choices, rechecks prerequisites and applies consented effects.
+Saved checkpoints, archive links and explicit successor approval preserve history
+across segments, paused projects and reconnection. NPC summaries project only
+the currently bound state; prose does not establish a completed or saved action.
+
+These host/native components have [public harness evidence](adaptive-publication.md).
+They still need a complete synthetic gameplay package and their own exact-ROM
+play qualification. The [Gym proposal](gym-integration.md) would reuse presentation
+patterns while keeping clinical tools, clocks and grading in Gym; no Gym adapter
+is present today.
 
 The [native export](../rom-source/README.md) does not supply the generated founder
 and adventure packages used by the recorded local build. A successful upstream
 bootstrap is source reconstruction, not proof of a playable or save-compatible
-Helix release.
+Helix release. The same distinction applies to the adaptive bundle.
 
 ## The indicator model
 
@@ -63,5 +87,8 @@ loopback-only and provides no shared-world authority.
 The usual libretro mGBA frontend lacks the desktop Lua bridge used here. An
 RG34XX adapter needs explicit mailbox bounds, scheduling, cancellation, controls
 and normal-save proof on physical hardware. Linux ARM64 container checks cover
-the Python service only. Offline reset currently returns the host-backed language
-preference to English; offline language persistence is unfinished.
+the Python service and host C model, not the emulator or GBA CPU. Offline reset
+returned the host-backed language preference to English in the historical V17
+setup. The later V18 candidate adds
+native saved EN/PT language; its [verification](verification.md) remains scoped
+to that build. Neither result establishes physical-device support.
