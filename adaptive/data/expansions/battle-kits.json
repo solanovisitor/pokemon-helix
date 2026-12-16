@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "handler": "helix.practice-kits.v1",
+  "trial_state": {
+    "first_flag": 2288,
+    "bytes": 1,
+    "accepted": [
+      0,
+      161,
+      163,
+      165,
+      167
+    ]
+  },
+  "opponents": [
+    {
+      "id": 4,
+      "name": "TALO",
+      "species": 1579,
+      "personality": 1213740036,
+      "ot_id": 1213741121,
+      "stats": [
+        46,
+        50,
+        40,
+        35,
+        40,
+        38
+      ],
+      "types": [
+        1,
+        5
+      ],
+      "moves": [
+        33,
+        98,
+        189,
+        106
+      ],
+      "style": 2,
+      "art_reuse": "helix_founder_one"
+    },
+    {
+      "id": 5,
+      "name": "BRISA",
+      "species": 1580,
+      "personality": 1213740037,
+      "ot_id": 1213741122,
+      "stats": [
+        42,
+        36,
+        38,
+        65,
+        50,
+        40
+      ],
+      "types": [
+        12,
+        1
+      ],
+      "moves": [
+        55,
+        98,
+        189,
+        129
+      ],
+      "style": 3,
+      "art_reuse": "helix_founder_two"
+    }
+  ],
+  "acquisition": "npc_only",
+  "rewards": "none"
+}

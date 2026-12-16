@@ -1,0 +1,28 @@
+{
+  "base_phenotype": "Original small amphibious river companion: rounded fish-salamander body, four short fin-feet, luminous whiskers and broad tail. Variable ear fins, body proportions and markings retain family anatomy.",
+  "baseline_virtual_genotype": {
+    "alleles": 16,
+    "loci": 96,
+    "packed_hex": "28078665e5a603152abe39b2e742876778659b708393d77efed0d436ad4c2c18d2892426f26b170e516f469ab3e62784b0d3a92c5180d240131232ec7ff65ff894cd948f455b166bd545234eda8d0b1b12818bc3a7ef4f0cbb7f1fcf35d735c7",
+    "ploidy": 2,
+    "schema": "aurora-virtual-genome-v2"
+  },
+  "compatibility_group": "lumifin",
+  "gameplay_defaults": {
+    "experience_curve": "medium_fast",
+    "role": "authored_water_companion"
+  },
+  "genetic_schema": "aurora-virtual-genome-v2",
+  "label": "Lumifin Tide",
+  "primer_id": "lumifin-tide",
+  "reference_art_sha256": null,
+  "reference_id": "zebrafish-fragment-v1",
+  "schema_version": 1,
+  "version": 1,
+  "visual_constraints": [
+    "Readable native 64x64 pixel silhouette",
+    "Original anatomy; no copied existing Pokemon",
+    "Distinct body shape and markings between individuals",
+    "Front and rear views of one coherent individual; no fixed allele to color mapping"
+  ]
+}

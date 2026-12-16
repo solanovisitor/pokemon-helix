@@ -1,0 +1,39 @@
+{
+  "accuracy_objective": "refuse_illuminate_or_flying_or_stage_floor",
+  "acquisition": "npc_only",
+  "handler": "helix.tactical-training.v1",
+  "legacy_policy": "preserve_profile_4_and_5_and_trial_v1",
+  "opponent": {
+    "art_reuse": "helix_founder_two",
+    "id": 6,
+    "moves": [
+      55,
+      98,
+      189,
+      182
+    ],
+    "name": "BRISA",
+    "ot_id": 1213741123,
+    "personality": 1213740038,
+    "species": 1580,
+    "stats": [
+      42,
+      36,
+      38,
+      65,
+      50,
+      40
+    ],
+    "types": [
+      12,
+      1
+    ]
+  },
+  "pattern": "protect_even_turn_when_legal_then_public_pressure",
+  "persistent_bytes": 0,
+  "policy": "helix-brisa-public-pressure-v3",
+  "public_context": "helix-brisa-protect-open-training-v3",
+  "rewards": "none",
+  "role": "opponent_policy",
+  "schema_version": 1
+}

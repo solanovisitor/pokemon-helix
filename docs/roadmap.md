@@ -1,5 +1,9 @@
 # Roadmap
 
+The table below describes the retained root public V18 line. The newer exported
+adaptive runtime is indexed in [current development status](adaptive-publication.md);
+use that source before rebuilding capabilities already implemented there.
+
 The goal is to learn this world's nature and become a capable breeder, with
 companions whose usefulness, relationships and lineage history endure. Maps,
 habitats, NPC motives and experiments should reinforce that experience. Rarity,

@@ -1,0 +1,14 @@
+static const struct SpriteFrameImage sExhibitPic0[] = {{(const u8 *)gHelixExhibitionPixels[0],256}};
+static const struct SpriteFrameImage sExhibitPic1[] = {{(const u8 *)gHelixExhibitionPixels[1],256}};
+static const struct SpriteFrameImage sExhibitPic2[] = {{(const u8 *)gHelixExhibitionPixels[2],256}};
+static const struct SpriteFrameImage sExhibitPic3[] = {{(const u8 *)gHelixExhibitionPixels[3],256}};
+static const struct SpriteFrameImage sExhibitPic4[] = {{(const u8 *)gHelixExhibitionPixels[4],256}};
+static const struct SpriteFrameImage sExhibitPic5[] = {{(const u8 *)gHelixExhibitionPixels[5],256}};
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HelixExhibition[6] = {
+{.tileTag=TAG_NONE,.paletteTag=OBJ_EVENT_PAL_TAG_HELIX_EXHIBITION,.reflectionPaletteTag=OBJ_EVENT_PAL_TAG_NONE,.size=256,.width=16,.height=32,.paletteSlot=PALSLOT_NPC_SPECIAL,.shadowSize=SHADOW_SIZE_S,.inanimate=TRUE,.compressed=FALSE,.tracks=TRACKS_NONE,.oam=&gObjectEventBaseOam_16x32,.subspriteTables=sOamTables_16x32,.anims=sAnimTable_Inanimate,.images=sExhibitPic0},
+{.tileTag=TAG_NONE,.paletteTag=OBJ_EVENT_PAL_TAG_HELIX_EXHIBITION,.reflectionPaletteTag=OBJ_EVENT_PAL_TAG_NONE,.size=256,.width=16,.height=32,.paletteSlot=PALSLOT_NPC_SPECIAL,.shadowSize=SHADOW_SIZE_S,.inanimate=TRUE,.compressed=FALSE,.tracks=TRACKS_NONE,.oam=&gObjectEventBaseOam_16x32,.subspriteTables=sOamTables_16x32,.anims=sAnimTable_Inanimate,.images=sExhibitPic1},
+{.tileTag=TAG_NONE,.paletteTag=OBJ_EVENT_PAL_TAG_HELIX_EXHIBITION,.reflectionPaletteTag=OBJ_EVENT_PAL_TAG_NONE,.size=256,.width=16,.height=32,.paletteSlot=PALSLOT_NPC_SPECIAL,.shadowSize=SHADOW_SIZE_S,.inanimate=TRUE,.compressed=FALSE,.tracks=TRACKS_NONE,.oam=&gObjectEventBaseOam_16x32,.subspriteTables=sOamTables_16x32,.anims=sAnimTable_Inanimate,.images=sExhibitPic2},
+{.tileTag=TAG_NONE,.paletteTag=OBJ_EVENT_PAL_TAG_HELIX_EXHIBITION,.reflectionPaletteTag=OBJ_EVENT_PAL_TAG_NONE,.size=256,.width=16,.height=32,.paletteSlot=PALSLOT_NPC_SPECIAL,.shadowSize=SHADOW_SIZE_S,.inanimate=TRUE,.compressed=FALSE,.tracks=TRACKS_NONE,.oam=&gObjectEventBaseOam_16x32,.subspriteTables=sOamTables_16x32,.anims=sAnimTable_Inanimate,.images=sExhibitPic3},
+{.tileTag=TAG_NONE,.paletteTag=OBJ_EVENT_PAL_TAG_HELIX_EXHIBITION,.reflectionPaletteTag=OBJ_EVENT_PAL_TAG_NONE,.size=256,.width=16,.height=32,.paletteSlot=PALSLOT_NPC_SPECIAL,.shadowSize=SHADOW_SIZE_S,.inanimate=TRUE,.compressed=FALSE,.tracks=TRACKS_NONE,.oam=&gObjectEventBaseOam_16x32,.subspriteTables=sOamTables_16x32,.anims=sAnimTable_Inanimate,.images=sExhibitPic4},
+{.tileTag=TAG_NONE,.paletteTag=OBJ_EVENT_PAL_TAG_HELIX_EXHIBITION,.reflectionPaletteTag=OBJ_EVENT_PAL_TAG_NONE,.size=256,.width=16,.height=32,.paletteSlot=PALSLOT_NPC_SPECIAL,.shadowSize=SHADOW_SIZE_S,.inanimate=TRUE,.compressed=FALSE,.tracks=TRACKS_NONE,.oam=&gObjectEventBaseOam_16x32,.subspriteTables=sOamTables_16x32,.anims=sAnimTable_Inanimate,.images=sExhibitPic5},
+};

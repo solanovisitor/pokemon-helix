@@ -1,0 +1,173 @@
+{
+  "audit": {
+    "path": "artifacts/helix-expansion-r5/preflight-20260922T142306Z/snapshot.json",
+    "sha256": "b317ba47d95df3644b666dc2c6c359188de5c3be815f546ef931f9347f48511c"
+  },
+  "available": [
+    {
+      "key": "0x8f0",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f1",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f2",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f3",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f4",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f5",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f6",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f7",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f8",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8f9",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fa",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fb",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fc",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fd",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8fe",
+      "namespace": "flag"
+    },
+    {
+      "key": "0x8ff",
+      "namespace": "flag"
+    },
+    {
+      "key": "talo-v1",
+      "namespace": "profile"
+    },
+    {
+      "key": "brisa-v1",
+      "namespace": "profile"
+    },
+    {
+      "key": "trial-kits-v1",
+      "namespace": "quest"
+    },
+    {
+      "key": "trial-kits-v1",
+      "namespace": "receipt"
+    },
+    {
+      "key": "recovery-station-v1",
+      "namespace": "quest"
+    },
+    {
+      "key": "recovery-station-v1",
+      "namespace": "receipt"
+    },
+    {
+      "key": "helix-research-post:4",
+      "namespace": "event"
+    },
+    {
+      "key": "brisa-v2",
+      "namespace": "profile"
+    }
+  ],
+  "base": {
+    "elf_sha256": "1e335deda999df44f9e206fd9e07098f4bda40bcef1e5244f9059413313e3caa",
+    "rom_sha256": "e686fcb517de2f551dfa14ca2e89baf53fb96f98ea3fef3e280da4f896feceb9"
+  },
+  "capabilities": [
+    {
+      "capability_id": "compiled-expansion",
+      "version": 1
+    },
+    {
+      "capability_id": "tactical-training",
+      "version": 1
+    }
+  ],
+  "handlers": [
+    {
+      "handler_id": "practice-kits",
+      "source": {
+        "path": "expansion/native/helix_content_expansion.c",
+        "sha256": "8bb5dce119f5f389132a6ab325ce20cf686201cb1cfd22cb5d6b790a6f0e0bf5"
+      },
+      "version": 1
+    },
+    {
+      "handler_id": "recovery-station",
+      "source": {
+        "path": "expansion/native/helix_content_expansion.c",
+        "sha256": "8bb5dce119f5f389132a6ab325ce20cf686201cb1cfd22cb5d6b790a6f0e0bf5"
+      },
+      "version": 1
+    },
+    {
+      "handler_id": "tactical-training",
+      "source": {
+        "path": "expansion/r5/native/helix_tactical_training.c",
+        "sha256": "1d19faf47365e1322037268fc70253c1a96bdfdef77142fbbe6726da85c21b32"
+      },
+      "version": 1
+    }
+  ],
+  "occupied": [],
+  "predecessor_capabilities": {
+    "path": "data/expansions/capabilities-r4.json",
+    "sha256": "31a977da64e969e31ad7aeff323d8d9c72969c7d1b7404573ced1bf777efa222"
+  },
+  "resources": [
+    {
+      "limit": 262144,
+      "name": "ewram_bytes",
+      "used": 248100
+    },
+    {
+      "limit": 32768,
+      "name": "iwram_bytes",
+      "used": 28392
+    },
+    {
+      "limit": 33554432,
+      "name": "rom_bytes",
+      "used": 27093852
+    },
+    {
+      "limit": 1624,
+      "name": "saveblock3_bytes",
+      "used": 1624
+    }
+  ],
+  "save_layout_sha256": "9b3eea0bb633546307147eedab3945b2b9ddcc95f6fdbb82b299264117f4b1d6",
+  "schema_version": 2
+}

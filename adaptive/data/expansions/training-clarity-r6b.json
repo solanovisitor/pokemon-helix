@@ -1,0 +1,44 @@
+{
+  "overrides": [
+    {
+      "replacement": {
+        "path": "expansion/r6/native/helix_tactical_training.c",
+        "sha256": "5f3651f7d78e4c57d113c46bf5c2f38bd57f4f1ba809ab46d3026b1a950e570c"
+      },
+      "source": {
+        "path": "expansion/r5/native/helix_tactical_training.c",
+        "sha256": "daa2a269d02252c7a73bcf62e254688429372d69ec8a55c7cd327b1c644a99d7"
+      },
+      "target": "src/helix_tactical_training.c"
+    },
+    {
+      "replacement": {
+        "path": "jev/r6/native/helix_tactics.c",
+        "sha256": "fcc3d3176ad22ce321b494304a38b5cea5972f167b8b84539f82bc3d04ed1079"
+      },
+      "source": {
+        "path": "jev/r5/native/helix_tactics.c",
+        "sha256": "11a59f5e82bacc009f27da867d26741b5688b64034c6b49edd87c13e4d937f52"
+      },
+      "target": "src/helix_tactics.c"
+    }
+  ],
+  "preserved_definitions": {
+    "helix:brisa-strategy:v2": "4cafdc000dad2ce9009b4c8fbc093450436c5f64537f498a4c29ecffda283f32",
+    "helix:protect-training:v1": "d674110f9c7b75d9e2e815bdefc9a1366a1cdafe3df792c60a7c03c2a9046991",
+    "helix:recovery-station:v1": "cb1cbeef11469bed973413f1131b13581f0de92d45f9af81b93d4f34be5c88c6",
+    "helix:trial-kits:v1": "177b42b92ee1b37be474ed908d2db4ace4e33ff9e2c6633c20df184466e32407"
+  },
+  "schema": "helix-training-text-derivation-v1",
+  "source_build": {
+    "path": "artifacts/helix-expansion/candidate-11/build.json",
+    "sha256": "b3aebd35711343b3826b0cad1b6a5adb72ff4956bd5028798ab17ddc1557db2e"
+  },
+  "source_elf_sha256": "657a4aaed55cb6661bb4e0b745c5f61388e65526dc51d7c23810b4638bccce82",
+  "source_manifest": {
+    "path": "data/expansions/catalog-r5c/tactical-03.json",
+    "sha256": "5d00c899b0fd838da345c74a3df2b65f8986be22ab7a457eee5085ff380b52c6"
+  },
+  "source_manifest_sha256": "4a8c84301fc703e6077d86e90b6e1df3ae6af71f4a3dfa4b12dfb55d8753bac1",
+  "source_rom_sha256": "234ebd335a2a9fde04d7b7b40e4923c16d565b7ce1db4d6d6e7a3c1bc56585d4"
+}

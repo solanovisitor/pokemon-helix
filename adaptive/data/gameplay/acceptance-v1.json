@@ -1,0 +1,32 @@
+{
+  "schema": "helix-personalized-acceptance-v1",
+  "frozen_from": "User Plan004 dated2026-09-22",
+  "baseline_rom_sha256": "234ebd335a2a9fde04d7b7b40e4923c16d565b7ce1db4d6d6e7a3c1bc56585d4",
+  "minimums": {
+    "paired_trainer_scenarios": 12,
+    "trainer_contexts": 24,
+    "normalized_graphs": 6,
+    "consequence_classes": 3,
+    "capability_kinds_per_graph": 3,
+    "negotiation_cases": 8,
+    "paired_outcome_followups": 3,
+    "host_campaign_interactions": 512,
+    "host_completed_instances": 64,
+    "simultaneously_active_instances": 2,
+    "exact_rom_generated_graphs": 3,
+    "locales": [
+      "en",
+      "pt-BR"
+    ],
+    "founders": [
+      "NAUTIL",
+      "FERRO"
+    ]
+  },
+  "live": {
+    "authorized": false,
+    "provider_calls": 0,
+    "pricing_verified": false
+  },
+  "gate_policy": "Do not lower thresholds after failures; synthetic host checks do not establish native playability. All native capability releases require exact-ROM screenshots and state/ordinary-save assertions."
+}

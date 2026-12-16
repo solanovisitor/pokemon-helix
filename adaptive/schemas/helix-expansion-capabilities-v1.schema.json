@@ -1,0 +1,232 @@
+{
+  "$defs": {
+    "BuildPin": {
+      "additionalProperties": false,
+      "properties": {
+        "rom_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Rom Sha256",
+          "type": "string"
+        },
+        "elf_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Elf Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rom_sha256",
+        "elf_sha256"
+      ],
+      "title": "BuildPin",
+      "type": "object"
+    },
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 256,
+          "minLength": 1,
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    },
+    "Handler": {
+      "additionalProperties": false,
+      "properties": {
+        "handler_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Handler Id",
+          "type": "string"
+        },
+        "version": {
+          "maximum": 65535,
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "source": {
+          "$ref": "#/$defs/FilePin"
+        }
+      },
+      "required": [
+        "handler_id",
+        "version",
+        "source"
+      ],
+      "title": "Handler",
+      "type": "object"
+    },
+    "Requirement": {
+      "additionalProperties": false,
+      "properties": {
+        "capability_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Capability Id",
+          "type": "string"
+        },
+        "version": {
+          "maximum": 65535,
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "capability_id",
+        "version"
+      ],
+      "title": "Requirement",
+      "type": "object"
+    },
+    "Reservation": {
+      "additionalProperties": false,
+      "properties": {
+        "namespace": {
+          "enum": [
+            "map",
+            "event",
+            "trainer",
+            "flag",
+            "var",
+            "species",
+            "profile",
+            "palette",
+            "tile",
+            "quest",
+            "receipt"
+          ],
+          "title": "Namespace",
+          "type": "string"
+        },
+        "key": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Key",
+          "type": "string"
+        }
+      },
+      "required": [
+        "namespace",
+        "key"
+      ],
+      "title": "Reservation",
+      "type": "object"
+    },
+    "ResourceLimit": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Name",
+          "type": "string"
+        },
+        "used": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Used",
+          "type": "integer"
+        },
+        "limit": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Limit",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "name",
+        "used",
+        "limit"
+      ],
+      "title": "ResourceLimit",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "base": {
+      "$ref": "#/$defs/BuildPin"
+    },
+    "save_layout_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Save Layout Sha256",
+      "type": "string"
+    },
+    "capabilities": {
+      "items": {
+        "$ref": "#/$defs/Requirement"
+      },
+      "maxItems": 64,
+      "minItems": 1,
+      "title": "Capabilities",
+      "type": "array"
+    },
+    "handlers": {
+      "items": {
+        "$ref": "#/$defs/Handler"
+      },
+      "maxItems": 64,
+      "minItems": 1,
+      "title": "Handlers",
+      "type": "array"
+    },
+    "resources": {
+      "items": {
+        "$ref": "#/$defs/ResourceLimit"
+      },
+      "maxItems": 32,
+      "minItems": 4,
+      "title": "Resources",
+      "type": "array"
+    },
+    "occupied": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Reservation"
+      },
+      "maxItems": 4096,
+      "title": "Occupied",
+      "type": "array"
+    },
+    "available": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Reservation"
+      },
+      "maxItems": 4096,
+      "title": "Available",
+      "type": "array"
+    },
+    "audit": {
+      "$ref": "#/$defs/FilePin"
+    }
+  },
+  "required": [
+    "schema_version",
+    "base",
+    "save_layout_sha256",
+    "capabilities",
+    "handlers",
+    "resources",
+    "audit"
+  ],
+  "title": "Capabilities",
+  "type": "object"
+}

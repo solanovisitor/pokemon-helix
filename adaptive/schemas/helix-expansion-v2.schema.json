@@ -1,0 +1,429 @@
+{
+  "$defs": {
+    "BuildPin": {
+      "additionalProperties": false,
+      "properties": {
+        "elf_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Elf Sha256",
+          "type": "string"
+        },
+        "rom_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Rom Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rom_sha256",
+        "elf_sha256"
+      ],
+      "title": "BuildPin",
+      "type": "object"
+    },
+    "Content": {
+      "additionalProperties": false,
+      "properties": {
+        "content_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Content Id",
+          "type": "string"
+        },
+        "definition": {
+          "$ref": "#/$defs/FilePin"
+        },
+        "handler_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Handler Id",
+          "type": "string"
+        },
+        "handler_version": {
+          "maximum": 65535,
+          "minimum": 1,
+          "title": "Handler Version",
+          "type": "integer"
+        },
+        "references": {
+          "default": [],
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+            "type": "string"
+          },
+          "maxItems": 32,
+          "title": "References",
+          "type": "array"
+        },
+        "title": {
+          "$ref": "#/$defs/Localized"
+        }
+      },
+      "required": [
+        "content_id",
+        "handler_id",
+        "handler_version",
+        "definition",
+        "title"
+      ],
+      "title": "Content",
+      "type": "object"
+    },
+    "Dependency": {
+      "additionalProperties": false,
+      "properties": {
+        "expansion_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Expansion Id",
+          "type": "string"
+        },
+        "manifest_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Manifest Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "expansion_id",
+        "manifest_sha256"
+      ],
+      "title": "Dependency",
+      "type": "object"
+    },
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 256,
+          "minLength": 1,
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    },
+    "Localized": {
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "maxLength": 160,
+          "minLength": 1,
+          "title": "En",
+          "type": "string"
+        },
+        "pt": {
+          "maxLength": 160,
+          "minLength": 1,
+          "title": "Pt",
+          "type": "string"
+        }
+      },
+      "required": [
+        "en",
+        "pt"
+      ],
+      "title": "Localized",
+      "type": "object"
+    },
+    "Migration": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "$ref": "#/$defs/FilePin"
+        },
+        "from_layout_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "From Layout Sha256",
+          "type": "string"
+        },
+        "handler_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Handler Id",
+          "type": "string"
+        },
+        "handler_version": {
+          "maximum": 65535,
+          "minimum": 1,
+          "title": "Handler Version",
+          "type": "integer"
+        },
+        "to_layout_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "To Layout Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "from_layout_sha256",
+        "to_layout_sha256",
+        "handler_id",
+        "handler_version",
+        "evidence"
+      ],
+      "title": "Migration",
+      "type": "object"
+    },
+    "PredecessorBuild": {
+      "additionalProperties": false,
+      "properties": {
+        "elf_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Elf Sha256",
+          "type": "string"
+        },
+        "receipt": {
+          "$ref": "#/$defs/FilePin"
+        },
+        "rom_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Rom Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rom_sha256",
+        "elf_sha256",
+        "receipt"
+      ],
+      "title": "PredecessorBuild",
+      "type": "object"
+    },
+    "Requirement": {
+      "additionalProperties": false,
+      "properties": {
+        "capability_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Capability Id",
+          "type": "string"
+        },
+        "version": {
+          "maximum": 65535,
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "capability_id",
+        "version"
+      ],
+      "title": "Requirement",
+      "type": "object"
+    },
+    "Reservation": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Key",
+          "type": "string"
+        },
+        "namespace": {
+          "enum": [
+            "map",
+            "event",
+            "trainer",
+            "flag",
+            "var",
+            "species",
+            "profile",
+            "palette",
+            "tile",
+            "quest",
+            "receipt"
+          ],
+          "title": "Namespace",
+          "type": "string"
+        }
+      },
+      "required": [
+        "namespace",
+        "key"
+      ],
+      "title": "Reservation",
+      "type": "object"
+    },
+    "Resource": {
+      "additionalProperties": false,
+      "properties": {
+        "amount": {
+          "maximum": 2147483647,
+          "minimum": 0,
+          "title": "Amount",
+          "type": "integer"
+        },
+        "name": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "amount"
+      ],
+      "title": "Resource",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "acquisition_policy": {
+      "const": "no_new_individuals",
+      "default": "no_new_individuals",
+      "title": "Acquisition Policy",
+      "type": "string"
+    },
+    "base": {
+      "$ref": "#/$defs/BuildPin"
+    },
+    "contents": {
+      "items": {
+        "$ref": "#/$defs/Content"
+      },
+      "maxItems": 64,
+      "minItems": 1,
+      "title": "Contents",
+      "type": "array"
+    },
+    "coral": {
+      "const": "prepared_blocked",
+      "default": "prepared_blocked",
+      "title": "Coral",
+      "type": "string"
+    },
+    "dependencies": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Dependency"
+      },
+      "maxItems": 16,
+      "title": "Dependencies",
+      "type": "array"
+    },
+    "expansion_id": {
+      "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+      "title": "Expansion Id",
+      "type": "string"
+    },
+    "files": {
+      "items": {
+        "$ref": "#/$defs/FilePin"
+      },
+      "maxItems": 256,
+      "minItems": 1,
+      "title": "Files",
+      "type": "array"
+    },
+    "kind": {
+      "const": "tactical_training",
+      "title": "Kind",
+      "type": "string"
+    },
+    "migration": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Migration"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "mode": {
+      "const": "fixture",
+      "default": "fixture",
+      "title": "Mode",
+      "type": "string"
+    },
+    "predecessor": {
+      "$ref": "#/$defs/Dependency"
+    },
+    "predecessor_build": {
+      "$ref": "#/$defs/PredecessorBuild"
+    },
+    "provider_requests": {
+      "const": 0,
+      "default": 0,
+      "title": "Provider Requests",
+      "type": "integer"
+    },
+    "requires": {
+      "items": {
+        "$ref": "#/$defs/Requirement"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "title": "Requires",
+      "type": "array"
+    },
+    "reservations": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Reservation"
+      },
+      "maxItems": 256,
+      "title": "Reservations",
+      "type": "array"
+    },
+    "resources": {
+      "items": {
+        "$ref": "#/$defs/Resource"
+      },
+      "maxItems": 32,
+      "minItems": 4,
+      "title": "Resources",
+      "type": "array"
+    },
+    "runtime_installation": {
+      "const": "compiled_only",
+      "default": "compiled_only",
+      "title": "Runtime Installation",
+      "type": "string"
+    },
+    "save_layout_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Save Layout Sha256",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 2,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "title": {
+      "$ref": "#/$defs/Localized"
+    },
+    "upstream_revision": {
+      "const": "36f5cf6271c382d4dc161ba040dd1dd3bc8b2a7f",
+      "default": "36f5cf6271c382d4dc161ba040dd1dd3bc8b2a7f",
+      "title": "Upstream Revision",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "expansion_id",
+    "kind",
+    "title",
+    "base",
+    "predecessor",
+    "requires",
+    "contents",
+    "files",
+    "resources",
+    "save_layout_sha256",
+    "predecessor_build"
+  ],
+  "title": "ExpansionManifest",
+  "type": "object"
+}

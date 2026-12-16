@@ -1,0 +1,29 @@
+{
+  "cancellation": "before_battle_or_forfeit",
+  "coach": "helix-protect-training-tutor-v3",
+  "decision": "attack_or_harden_during_public_guard_then_attack_or_protect_during_pressure",
+  "entry": "explicit_native_consent",
+  "forecast": "unavailable_without_exact_policy3_corpus",
+  "handler": "helix.tactical-training.v1",
+  "opponent_id": 6,
+  "persistent_bytes": 0,
+  "receipt": "none",
+  "restoration": "full_party_before_return_to_field",
+  "rewards": "no_xp_no_items_no_births",
+  "role": "optional_training",
+  "schema_version": 1,
+  "temporary_player_kit": {
+    "ferro": [
+      33,
+      55,
+      106,
+      182
+    ],
+    "nautil": [
+      33,
+      55,
+      106,
+      182
+    ]
+  }
+}

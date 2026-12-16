@@ -1,5 +1,9 @@
 # Pokémon Helix documentation
 
+For the newer personalized gameplay implementation, start with
+[external-agent access](external-agents.md) and [adaptive source](../adaptive/README.md).
+The [Gym integration](gym-integration.md) is a separate design proposal.
+
 Start with the game experience, run an experiment, or choose a part of the
 project to work on. The public repository contains source and host tools;
 the game shown in development captures is not yet a playable public release.

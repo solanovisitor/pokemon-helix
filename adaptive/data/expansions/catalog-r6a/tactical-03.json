@@ -1,0 +1,240 @@
+{
+  "acquisition_policy": "no_new_individuals",
+  "base": {
+    "elf_sha256": "1e335deda999df44f9e206fd9e07098f4bda40bcef1e5244f9059413313e3caa",
+    "rom_sha256": "e686fcb517de2f551dfa14ca2e89baf53fb96f98ea3fef3e280da4f896feceb9"
+  },
+  "contents": [
+    {
+      "content_id": "helix:brisa-strategy:v2",
+      "definition": {
+        "path": "data/expansions/brisa-strategy-v2.json",
+        "sha256": "4cafdc000dad2ce9009b4c8fbc093450436c5f64537f498a4c29ecffda283f32"
+      },
+      "handler_id": "tactical-training",
+      "handler_version": 1,
+      "references": [
+        "helix:trial-kits:v1"
+      ],
+      "title": {
+        "en": "BRISA reads the light",
+        "pt": "BRISA observa a luz"
+      }
+    },
+    {
+      "content_id": "helix:protect-training:v1",
+      "definition": {
+        "path": "data/expansions/protect-training-v1.json",
+        "sha256": "d674110f9c7b75d9e2e815bdefc9a1366a1cdafe3df792c60a7c03c2a9046991"
+      },
+      "handler_id": "tactical-training",
+      "handler_version": 1,
+      "references": [
+        "helix:brisa-strategy:v2"
+      ],
+      "title": {
+        "en": "Attack or prepare",
+        "pt": "Atacar ou preparar"
+      }
+    }
+  ],
+  "coral": "prepared_blocked",
+  "dependencies": [],
+  "expansion_id": "helix:tactical-03-r6a",
+  "files": [
+    {
+      "path": "companion/jev_r5_coach.py",
+      "sha256": "831eb801ae2fb7349e20acf709a97a7300bb98c72f4f8242a06f11f5d97d7f30"
+    },
+    {
+      "path": "companion/jev_r5_field.py",
+      "sha256": "8210a4cd215832a3a5c244c8eae083db3e169cadd73c434f9b969efe6b11c92e"
+    },
+    {
+      "path": "companion/jev_r5_forecast.py",
+      "sha256": "9d1edde573a60034699ebc7e2192cdc7fd8f49cc200a697af4990c4b45f470e4"
+    },
+    {
+      "path": "companion/jev_r5_policy.py",
+      "sha256": "ef1741d4fb2b91b6dbd6e98f545f6ca320dcf129526c32fd3049c8aa08e9b7d8"
+    },
+    {
+      "path": "companion/jev_r5_snapshot.py",
+      "sha256": "bc283c3863cde75e318a8a1fb876c67fe0225f635ad3d7295647fed44d3c888a"
+    },
+    {
+      "path": "data/expansions/brisa-strategy-v2.json",
+      "sha256": "4cafdc000dad2ce9009b4c8fbc093450436c5f64537f498a4c29ecffda283f32"
+    },
+    {
+      "path": "data/expansions/protect-training-v1.json",
+      "sha256": "d674110f9c7b75d9e2e815bdefc9a1366a1cdafe3df792c60a7c03c2a9046991"
+    },
+    {
+      "path": "data/expansions/training-clarity-r6a.json",
+      "sha256": "1b70a36cb9fbf4c486eba3c1d66312835b54e6aa34da4e01f5eea7e3a4158cb3"
+    },
+    {
+      "path": "expansion/r5/native/helix_practice.c",
+      "sha256": "5576eeec6894c7d3a36e6aff7fb67877c89c0760191668afafbc816ced1c65c1"
+    },
+    {
+      "path": "expansion/r5/native/helix_tactical_training.c",
+      "sha256": "daa2a269d02252c7a73bcf62e254688429372d69ec8a55c7cd327b1c644a99d7"
+    },
+    {
+      "path": "expansion/r5/native/helix_tactical_training.h",
+      "sha256": "c9cccb66bd0061f0f05a7a7f0bbffdcd545739dda1d888d176368ce96ddb2712"
+    },
+    {
+      "path": "expansion/r5/native/helix_tactical_training.inc",
+      "sha256": "912ec247f2a1a8f45b9fd2bdc223dbcd79d74287404394f0fc034ee5173e9e60"
+    },
+    {
+      "path": "expansion/r6/native/helix_tactical_training.c",
+      "sha256": "5f3651f7d78e4c57d113c46bf5c2f38bd57f4f1ba809ab46d3026b1a950e570c"
+    },
+    {
+      "path": "game_agents/expansion_budget_v2.py",
+      "sha256": "d070587e34196a390e71e3850667fb6bc4a3741c89109965a531be8fcde0518e"
+    },
+    {
+      "path": "game_agents/expansion_pipeline_v2.py",
+      "sha256": "0e9df0c000a55855af84f277a93df5e70e3e8637b15eb2bb27254f259918ed5d"
+    },
+    {
+      "path": "game_agents/expansion_pipeline_v3.py",
+      "sha256": "7e72132ee22edb74c5faf1eccb9b903d85e6c17563363781b2448e9dd2f17546"
+    },
+    {
+      "path": "jev/r5/native/helix_decisions.c",
+      "sha256": "3b73e3ff376cea664497a0cbb8e23b7a0d3a62fdf5a3cf7d2260d909b1805250"
+    },
+    {
+      "path": "jev/r5/native/helix_decisions.h",
+      "sha256": "b0ba3dc1ad301e43e51ba02c9c088567b256edea6c489c2fe82fdcb657035fb4"
+    },
+    {
+      "path": "jev/r5/native/helix_forecast.c",
+      "sha256": "0461d85b57c0f4af1c1ea6f5e68ca2890ba391f51764a5d595c538e68bbf5e43"
+    },
+    {
+      "path": "jev/r5/native/helix_forecast.h",
+      "sha256": "9a4a1d23c832a9636fe1b40fbcf48689fa692433aa61a42d2108e1b14823e062"
+    },
+    {
+      "path": "jev/r5/native/helix_opponent.c",
+      "sha256": "3c494e0d2e0d57910de5c0c4bd1af65c6346d32f70afabdbb6690d9649f64dd5"
+    },
+    {
+      "path": "jev/r5/native/helix_opponent.h",
+      "sha256": "a0bfe7b007eb9e8e062dcf18893004e93766ebf5a4d3cce118202dc70e277e58"
+    },
+    {
+      "path": "jev/r5/native/helix_tactical_policy.c",
+      "sha256": "90cb1072aeae0f6d2f233d7dee04220a44e80695f75a7aa4d5a01a57453a943b"
+    },
+    {
+      "path": "jev/r5/native/helix_tactical_policy.h",
+      "sha256": "fe52ebdfad476b70b1871be68990b7ab5c19229106014c4fc505042a08545b39"
+    },
+    {
+      "path": "jev/r5/native/helix_tactics.c",
+      "sha256": "11a59f5e82bacc009f27da867d26741b5688b64034c6b49edd87c13e4d937f52"
+    },
+    {
+      "path": "jev/r5/native/helix_tactics.h",
+      "sha256": "b0c038dff53a05b40bafe7dbb0b68926fe90f22ce282423995facc3c330c5f58"
+    },
+    {
+      "path": "jev/r6/native/helix_tactics.c",
+      "sha256": "fcc3d3176ad22ce321b494304a38b5cea5972f167b8b84539f82bc3d04ed1079"
+    },
+    {
+      "path": "scripts/build-helix-expansion-v2.py",
+      "sha256": "c6088cc95248e659f40587e7bf2645679483c23a4eab061b4b9a118a10e7da7b"
+    },
+    {
+      "path": "scripts/build-helix-expansion-v3.py",
+      "sha256": "1ac558156402fa0cc29ea80a7791953e97c6cfb36a95105a4b8dc925b1033206"
+    },
+    {
+      "path": "scripts/helix-expansion-v2.py",
+      "sha256": "8c373dfbec8dc3b6c71a144a6e87918892b6f324dcd001919e9a1bb01bc1884f"
+    },
+    {
+      "path": "scripts/helix-expansion-v3.py",
+      "sha256": "906f16b70e8b7ca6eae50b9c12f7b6ad4f45ec2200c797cd0ca8ecde6a07c758"
+    },
+    {
+      "path": "scripts/package-content-expansion-evidence.py",
+      "sha256": "86d83dd9a875c5f0a481aebf7a12a2ca193bb66fd5ba6e1a9d2524da10dafc19"
+    },
+    {
+      "path": "scripts/prepare-helix-expansion-v2.py",
+      "sha256": "fdf11d29c84e253280989ac53faf7c377f8ef5c58f1f7670241b531b81ed096a"
+    },
+    {
+      "path": "scripts/prepare-helix-expansion-v3.py",
+      "sha256": "2114b96affaab8badec6e7243a44a8ad67bd1448ce09eda845f5db57fc0442a9"
+    }
+  ],
+  "kind": "tactical_training",
+  "migration": null,
+  "mode": "fixture",
+  "predecessor": {
+    "expansion_id": "helix:field-02-r4",
+    "manifest_sha256": "a25daba95946f0e14c735fe50bf8033bf9b708afb6b195f4e5660b0a20f25d8a"
+  },
+  "predecessor_build": {
+    "elf_sha256": "2473eb593315a6567f8f645aa30126787beede9c5eeab0e70652e4727fb30056",
+    "receipt": {
+      "path": "artifacts/helix-expansion/candidate-08/build.json",
+      "sha256": "acbf2bc94dc4c88242101441d8410ff6d157f3ff047decaf98e9e427eecfe26c"
+    },
+    "rom_sha256": "5bf74dad19d9ff42a768cbbd80f3af5f4dc02e7e41fabb3785bc9d9ee693eb4d"
+  },
+  "provider_requests": 0,
+  "requires": [
+    {
+      "capability_id": "compiled-expansion",
+      "version": 1
+    },
+    {
+      "capability_id": "tactical-training",
+      "version": 1
+    }
+  ],
+  "reservations": [
+    {
+      "key": "brisa-v2",
+      "namespace": "profile"
+    }
+  ],
+  "resources": [
+    {
+      "amount": 100000,
+      "name": "rom_bytes"
+    },
+    {
+      "amount": 4096,
+      "name": "ewram_bytes"
+    },
+    {
+      "amount": 0,
+      "name": "iwram_bytes"
+    },
+    {
+      "amount": 0,
+      "name": "saveblock3_bytes"
+    }
+  ],
+  "runtime_installation": "compiled_only",
+  "save_layout_sha256": "9b3eea0bb633546307147eedab3945b2b9ddcc95f6fdbb82b299264117f4b1d6",
+  "schema_version": 2,
+  "title": {
+    "en": "BRISA's open practice",
+    "pt": "Treino aberto de BRISA"
+  },
+  "upstream_revision": "36f5cf6271c382d4dc161ba040dd1dd3bc8b2a7f"
+}

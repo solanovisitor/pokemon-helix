@@ -1,5 +1,10 @@
 # Continue development
 
+This is the retained V18 continuation brief. The newer implementation already
+contains quest execution, negotiation and segmented continuation. Read the
+[current external-agent entry](external-agents.md) before choosing work; do not
+treat the historical prompt below as an inventory of missing capabilities.
+
 Use this prompt for the next bounded implementation. Read the current
 [verification record](verification.md), [native source limits](../rom-source/README.md),
 [quest design](quest-agents.md), [agent tools](agent-tools.md) and

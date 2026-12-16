@@ -1,0 +1,189 @@
+{
+  "$defs": {
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 256,
+          "minLength": 1,
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    },
+    "NativeRun": {
+      "additionalProperties": false,
+      "properties": {
+        "run_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Run Id",
+          "type": "string"
+        },
+        "founder": {
+          "enum": [
+            "nautil",
+            "ferro"
+          ],
+          "title": "Founder",
+          "type": "string"
+        },
+        "language": {
+          "enum": [
+            "en",
+            "pt"
+          ],
+          "title": "Language",
+          "type": "string"
+        },
+        "state_assertions": {
+          "$ref": "#/$defs/FilePin"
+        },
+        "visual_review": {
+          "$ref": "#/$defs/FilePin"
+        },
+        "screenshots": {
+          "items": {
+            "$ref": "#/$defs/FilePin"
+          },
+          "maxItems": 512,
+          "minItems": 1,
+          "title": "Screenshots",
+          "type": "array"
+        },
+        "ordinary_saves": {
+          "items": {
+            "$ref": "#/$defs/FilePin"
+          },
+          "maxItems": 64,
+          "minItems": 2,
+          "title": "Ordinary Saves",
+          "type": "array"
+        },
+        "coverage": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+            "type": "string"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "title": "Coverage",
+          "type": "array"
+        },
+        "resolution": {
+          "anyOf": [
+            {
+              "enum": [
+                "hp",
+                "pp"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Resolution"
+        }
+      },
+      "required": [
+        "run_id",
+        "founder",
+        "language",
+        "state_assertions",
+        "visual_review",
+        "screenshots",
+        "ordinary_saves",
+        "coverage"
+      ],
+      "title": "NativeRun",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "mode": {
+      "const": "mgba_exact_rom",
+      "title": "Mode",
+      "type": "string"
+    },
+    "status": {
+      "const": "verified",
+      "title": "Status",
+      "type": "string"
+    },
+    "manifest_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Manifest Sha256",
+      "type": "string"
+    },
+    "rom_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Rom Sha256",
+      "type": "string"
+    },
+    "elf_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Elf Sha256",
+      "type": "string"
+    },
+    "runs": {
+      "items": {
+        "$ref": "#/$defs/NativeRun"
+      },
+      "maxItems": 16,
+      "minItems": 4,
+      "title": "Runs",
+      "type": "array"
+    },
+    "predecessor_continuity": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/FilePin"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "engine_evidence": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/FilePin"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "schema_version",
+    "mode",
+    "status",
+    "manifest_sha256",
+    "rom_sha256",
+    "elf_sha256",
+    "runs"
+  ],
+  "title": "NativeEvidence",
+  "type": "object"
+}

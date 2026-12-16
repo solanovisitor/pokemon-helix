@@ -1,0 +1,162 @@
+{
+  "$defs": {
+    "EngineCase": {
+      "additionalProperties": false,
+      "properties": {
+        "case_id": {
+          "enum": [
+            "protect-priority",
+            "blocked-damage",
+            "self-setup-through-protect",
+            "consecutive-success-failure",
+            "pp-consumption-and-exhaustion",
+            "unsupported-exceptions-refused"
+          ],
+          "title": "Case Id",
+          "type": "string"
+        },
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "seeds": {
+          "items": {
+            "maximum": 4294967295,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 64,
+          "minItems": 1,
+          "title": "Seeds",
+          "type": "array"
+        },
+        "trace": {
+          "$ref": "#/$defs/FilePin"
+        }
+      },
+      "required": [
+        "case_id",
+        "seeds",
+        "passed",
+        "trace"
+      ],
+      "title": "EngineCase",
+      "type": "object"
+    },
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 256,
+          "minLength": 1,
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "build": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "cases": {
+      "items": {
+        "$ref": "#/$defs/EngineCase"
+      },
+      "maxItems": 6,
+      "minItems": 6,
+      "title": "Cases",
+      "type": "array"
+    },
+    "elf_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Elf Sha256",
+      "type": "string"
+    },
+    "instrumentation": {
+      "items": {
+        "$ref": "#/$defs/FilePin"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "title": "Instrumentation",
+      "type": "array"
+    },
+    "instrumentation_review": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "mode": {
+      "const": "exact_native_engine_clone",
+      "title": "Mode",
+      "type": "string"
+    },
+    "passed": {
+      "title": "Passed",
+      "type": "boolean"
+    },
+    "persistence_evidence": {
+      "title": "Persistence Evidence",
+      "type": "boolean"
+    },
+    "rom_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Rom Sha256",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "source_identity_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Source Identity Sha256",
+      "type": "string"
+    },
+    "source_inputs": {
+      "additionalProperties": {
+        "$ref": "#/$defs/FilePin"
+      },
+      "maxProperties": 128,
+      "minProperties": 6,
+      "title": "Source Inputs",
+      "type": "object"
+    },
+    "state_assertions": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "visual_review": {
+      "$ref": "#/$defs/FilePin"
+    }
+  },
+  "required": [
+    "schema_version",
+    "mode",
+    "passed",
+    "persistence_evidence",
+    "rom_sha256",
+    "elf_sha256",
+    "build",
+    "source_identity_sha256",
+    "source_inputs",
+    "instrumentation",
+    "instrumentation_review",
+    "state_assertions",
+    "visual_review",
+    "cases"
+  ],
+  "title": "EngineEvidence",
+  "type": "object"
+}

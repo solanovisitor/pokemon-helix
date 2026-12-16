@@ -1,0 +1,177 @@
+{
+  "$defs": {
+    "ComparisonState": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "Family",
+          "type": "string"
+        },
+        "observations": {
+          "$ref": "#/$defs/FilePin"
+        },
+        "opponent_assumptions": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "title": "Opponent Assumptions",
+          "type": "array"
+        },
+        "seeds": {
+          "items": {
+            "maximum": 4294967295,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "maxItems": 64,
+          "minItems": 4,
+          "title": "Seeds",
+          "type": "array"
+        },
+        "source": {
+          "$ref": "#/$defs/FilePin"
+        },
+        "split": {
+          "enum": [
+            "development",
+            "evaluation"
+          ],
+          "title": "Split",
+          "type": "string"
+        },
+        "state_id": {
+          "pattern": "^[a-z0-9][a-z0-9:_-]{0,95}$",
+          "title": "State Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "state_id",
+        "family",
+        "split",
+        "seeds",
+        "opponent_assumptions",
+        "source",
+        "observations"
+      ],
+      "title": "ComparisonState",
+      "type": "object"
+    },
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "maxLength": 256,
+          "minLength": 1,
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "elf_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Elf Sha256",
+      "type": "string"
+    },
+    "horizon_turns": {
+      "maximum": 3,
+      "minimum": 1,
+      "title": "Horizon Turns",
+      "type": "integer"
+    },
+    "live_measured": {
+      "title": "Live Measured",
+      "type": "boolean"
+    },
+    "metrics": {
+      "additionalProperties": true,
+      "maxProperties": 3,
+      "minProperties": 3,
+      "title": "Metrics",
+      "type": "object"
+    },
+    "mode": {
+      "const": "paired_exact_native_clones",
+      "title": "Mode",
+      "type": "string"
+    },
+    "passed": {
+      "title": "Passed",
+      "type": "boolean"
+    },
+    "retained_negative_r4": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "rom_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Rom Sha256",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "seeds": {
+      "items": {
+        "maximum": 4294967295,
+        "minimum": 0,
+        "type": "integer"
+      },
+      "maxItems": 64,
+      "minItems": 4,
+      "title": "Seeds",
+      "type": "array"
+    },
+    "states": {
+      "items": {
+        "$ref": "#/$defs/ComparisonState"
+      },
+      "maxItems": 64,
+      "minItems": 8,
+      "title": "States",
+      "type": "array"
+    },
+    "visual_review": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "win_rate_claim": {
+      "title": "Win Rate Claim",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema_version",
+    "mode",
+    "passed",
+    "live_measured",
+    "win_rate_claim",
+    "rom_sha256",
+    "elf_sha256",
+    "seeds",
+    "horizon_turns",
+    "metrics",
+    "retained_negative_r4",
+    "visual_review",
+    "states"
+  ],
+  "title": "PolicyComparison",
+  "type": "object"
+}
