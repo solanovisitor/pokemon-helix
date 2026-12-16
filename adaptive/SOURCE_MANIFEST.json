@@ -6,7 +6,7 @@
     "Native host test include stripping retains the synthetic public fixture header."
   ],
   "files": {
-    "README.md": "fe0bff2abd84772eecca0f419ef361e9667ae2c680c69f9fb8e40a9fa1af172b",
+    "README.md": "8cb7066a83b902f4b45edad4571fcf207f1a5a1abaab5866fa51d33c463972a9",
     "bridge/bridge.lua": "a90a51f0d93cd08232009cfad415be0ea717cb71f4f856c67daac03110585b01",
     "bridge/decisions.lua": "c963ce8222b1fcd32caaf192d010bb93451ea3ef38b66321159a07546614d56c",
     "bridge/dynamic_history.lua": "923175c7e81f0169942a2795d947e2fb87e23dd7c189863d1a033955b05af2e7",

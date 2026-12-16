@@ -19,8 +19,8 @@ uv sync --locked --python 3.12
 uv run --offline --frozen python -m companion.demo
 ```
 
-Initial setup may download Python 3.12. After setup, the demo runs offline
-with no third-party Python dependencies.
+Initial setup may download Python 3.12 and the project's locked dependencies.
+The demo itself uses the standard library and runs offline after setup.
 
 ## Read the result
 
@@ -53,6 +53,7 @@ it does not read or edit Pokémon DNA.
 
 - [Understand the model and service](architecture.md#the-indicator-model).
 - [Run tests and service checks](verification.md#reproduce-public-checks).
+- [Work on current adaptive quests and NPCs](../adaptive/README.md).
 - [Work on native game source](../rom-source/README.md). Source reconstruction
   does not supply a playable public Helix release.
 - [Make a contribution](../CONTRIBUTING.md).

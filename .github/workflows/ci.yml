@@ -29,15 +29,13 @@ jobs:
         with:
           version: "0.11.12"
           enable-cache: false
-      - run: uv sync --locked --python 3.12 --extra generation
-      - run: uv run --locked python -m unittest discover -s tests -v
+      - run: make setup
+      - run: make test
       - name: Protect unrelated maps, collisions and opaque scene backgrounds
         run: uv run --locked --with pillow==11.3.0 python -m unittest discover -s tests -p test_native_asset_scope.py -v
       - run: uv run --locked python -m companion.demo
       - run: uv run --locked python platform/rg34xx/smoke.py
-      - run: uv run --locked python scripts/check-public.py
-      - run: uv run --locked python scripts/check-public-native-fixtures.py
-      - run: uv run --locked python scripts/check-adaptive-public.py
+      - run: make check-public
       - run: uv run --locked python scripts/smoke-agent-tools.py
   adaptive:
     runs-on: ubuntu-24.04
@@ -54,12 +52,10 @@ jobs:
         with:
           version: "0.11.12"
           enable-cache: false
-      - run: uv sync --project adaptive --locked --python 3.12 --extra generation
-      - run: python3 scripts/bootstrap-game.py --bundle adaptive/native-source --destination adaptive/game
-      - run: python3 scripts/bootstrap-game.py --bundle adaptive/native-source --destination adaptive/game
-      - run: make -C adaptive/game/tools/preproc
-      - run: uv run --offline --frozen python -m unittest discover -s tests -v
-        working-directory: adaptive
+      - run: make setup-adaptive
+      - run: make bootstrap-adaptive
+      - run: make bootstrap-adaptive
+      - run: make test-adaptive
   container:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 10

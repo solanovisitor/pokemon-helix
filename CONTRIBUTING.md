@@ -8,16 +8,30 @@ in an issue before starting a broad feature or save-format change.
 ## Set up and check your change
 
 Install Git and [uv](https://docs.astral.sh/uv/getting-started/installation/).
-From your fork:
+Clone your fork, then select the source line you are changing:
 
 ```sh
 git clone https://github.com/YOUR-USERNAME/pokemon-helix.git
 cd pokemon-helix
-uv sync --locked --python 3.12 --extra generation
-uv run --offline --frozen python -m companion.demo
-uv run --offline --frozen python -m unittest discover -s tests -v
-uv run --offline --frozen python platform/rg34xx/smoke.py
+make setup
+make demo
+make test
+make smoke
 ```
+
+Those commands cover the root V18 tools. For current adaptive gameplay, run from
+the same repository root:
+
+```sh
+make setup-adaptive
+make bootstrap-adaptive
+make test-adaptive
+```
+
+Adaptive checks also need a C/C++ compiler and Node.js. Its first bootstrap
+downloads the public upstream history; later invocations verify the existing
+source. `make test-adaptive` runs offline and never bootstraps implicitly.
+Keep the two locks and native bundles separate. See [adaptive setup](adaptive/README.md).
 
 Setup may download Python and locked dependencies. The demo and tests use synthetic inputs and require
 no API keys, emulator, personal files or retained game packages. The socket smoke
@@ -48,6 +62,11 @@ synthetic inputs. Report vulnerabilities using [SECURITY.md](SECURITY.md), and
 follow the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Open a pull request
+
+After reviewing and staging selected paths, run `make check-public`. When paths
+change, update `public-files.txt`; when adaptive files change, update their
+SHA-256 entries in `adaptive/SOURCE_MANIFEST.json`. The
+[publication workflow](docs/publication.md) defines the native bundle checks.
 
 Describe the problem, resulting behavior, commands you ran and remaining limits.
 Use focused tests for changed behavior; do not claim the historical game suite

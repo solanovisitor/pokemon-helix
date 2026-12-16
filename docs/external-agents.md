@@ -9,9 +9,9 @@ git clone https://github.com/solanovisitor/pokemon-helix.git
 cd pokemon-helix
 ```
 
-Until the publication PR is merged, fetch and switch to
-`codex/external-agent-access` to obtain the adaptive export described below.
-Use an exact commit in reproducible experiments.
+The adaptive export is available on `main`. Pin an exact commit in reproducible
+experiments. Read the [current handoff](continue-development.md) and choose work
+from the [roadmap](roadmap.md).
 
 | Goal | Entry point |
 | --- | --- |
@@ -26,25 +26,6 @@ do not mix its modules, lock or native source with the root V18 demo. Both trees
 use public dependencies. No private repository, developer-specific home path,
 credential service or accepted game save is a prerequisite for documented checks.
 
-## Continuation brief
-
-Start by reproducing the relevant public tests. Select a bounded task, inspect
-the existing implementation and retain its protocol, saved identities and
-once-only effects. Do not reimplement segmented quests or NPC context based on
-the older V18 handoff: their newer implementations are in `adaptive/`.
-
-For a playable increment, first prepare an explicitly synthetic complete package
-with its own identities and save namespace. Preserve source provenance and the
-public sanitizations. Build and play the exact ROM in mGBA, inspect screenshots,
-assert state and ordinary Save/Continue, and distinguish that evidence from host
-tests. Keep inference out of the frame loop. Live calls require explicit budget
-and configuration; fixtures remain the default.
-
-The Gym document is a proposal. Do not claim an integration or change Gym scoring
-until an adapter and parity evidence exist. Start with a public read-only replay.
-Private evaluation cases, gold answers and runtime user data must never become
-public fixture inputs.
-
-Commit reviewed paths, update `public-files.txt` and the adaptive source manifest,
-run the publication checks, then submit a PR. Preserve the existing license
-boundary; source availability does not relicense Pokémon or third-party assets.
+Run `make help` for the root and adaptive commands. The
+[contribution guide](../CONTRIBUTING.md) owns setup and review requirements;
+the [publication workflow](publication.md) owns the file and hash inventories.

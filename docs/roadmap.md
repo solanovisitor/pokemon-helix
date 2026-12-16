@@ -1,54 +1,60 @@
 # Roadmap
 
-The table below describes the retained root public V18 line. The newer exported
-adaptive runtime is indexed in [current development status](adaptive-publication.md);
-use that source before rebuilding capabilities already implemented there.
+Helix develops rare, lasting companions through observation, care, research and
+meaningful choices. Breeding mastery, lineage history and cooperation remain
+product goals. Current encounter tables do not establish global scarcity.
 
-The goal is to learn this world's nature and become a capable breeder, with
-companions whose usefulness, relationships and lineage history endure. Maps,
-habitats, NPC motives and experiments should reinforce that experience. Rarity,
-professional tools and future complementary specializations are design goals;
-current encounter tables and shops do not yet establish global scarcity.
+## What exists now
 
-| Status | Scope |
+| Area | Current boundary |
 | --- | --- |
-| Runnable in this repository | Deterministic assay, bounded host service, local graph, draft producers, visual asset fixtures, tests and portability smoke |
-| Accepted local V14 | Laboratory opening, persistent first companions, field investigation, individual records, village work and shared watering |
-| Verified local candidates | V15c native quest; V16b Quiet Garden and first native DNA slice; V17c MIRA/ADA's indicator assay; V18b offline assay and saved EN/PT preference |
-| Deliberately blocked | CORAL's birth, pending its later journey |
-| Planned / unfinished | General breeding, broad native lifecycle coverage, authenticated shared-world multiplayer, CRISPR and a global economy |
+| Root V18 tools | Runnable synthetic lab demo, bounded agents, public artwork integration and host tests |
+| Adaptive implementation | Validated quest graphs, native choices, staged episodes, stored projects, NPC context, renewable research and Jev; source and host/native harness checks are public |
+| Native bundles | Reconstructible public upstream plus reviewed patches/overlays; accepted packages are disabled and identities are synthetic |
+| Historical game acceptance | V14 remains the development default; later candidates retain their own evidence |
+| Gym | [Presentation design](gym-integration.md); no adapter or clinical badge system implemented |
+| Unfinished | Complete public campaign, general native breeding/evolution, CRISPR research, shared-world ownership, multiplayer and economy |
 
-Candidate means local evidence exists; it does not mean accepted release or a
-reproducible public game build. V14 stays the local default.
+[Verification](verification.md) and [adaptive publication](adaptive-publication.md)
+own test results. Source publication and CI do not promote a game release.
+CORAL remains blocked pending its later journey.
 
 ## Useful next contributions
 
-1. **Make the complete native build reproducible.** Specify generated-package
-   inputs and provenance, then create a separate synthetic public package with
-   new identities. Prove bootstrap/build/play from a clean checkout without
-   importing retained individuals or claiming compatibility with their saves.
-2. **Adapt and test RG34XX.** Implement a suitable frontend bridge, then verify
-   actual hardware, buttons, ordinary saves, power interruption and optional
-   peripherals. A container result does not close this gate.
-3. **Improve the laboratory lesson.** Gather comprehension and cost feedback;
-   compare a second explicitly synthetic culture or teach linked inheritance
-   without changing accepted DNA. Keep explanations concrete and age-accessible.
-4. **Design storage before expanding coverage.** Native DNA currently covers
-   Wingull/Pelipper and 40 lifetime records, including abandoned encounters.
-   Define migration, archive and capacity behavior before adding species,
-   evolution, gifts, trades, forms, eggs or Day Care. Do not recycle identities
-   or remove owned companions to make room.
-5. **Implement a quest coordinator.** Separate reusable definitions from player
-   instances and durable conversations. Start with a bounded NPC interview and
-   one visible native consequence; see the [quest contract](quest-agents.md).
+Choose one bounded increment. The first two tracks can progress independently;
+the Gym viewer does not require a complete GBA campaign.
 
-The V18b source retains language through ordinary save and computes the assay
-offline. The public variant has separate synthetic identities and requires its
-own mGBA verification. Its wait counter represents task iterations, not hardware
-frames; the local candidate measured about six seconds on desktop. Handheld
-pacing remains unmeasured.
+| Priority | Deliverable | Completion evidence |
+| --- | --- | --- |
+| 1 — Public playable slice | A complete synthetic package for one founder and one existing field/lab quest, with separate identities and save namespace | Clean-clone build, exact-ROM mGBA screenshots/state, cancellation, offline fallback and ordinary Save/Continue; record memory use |
+| 2 — Gym replay | Host-side viewer for one public synthetic claims trajectory, showing tool stations, chart writes and final checks | Same Gym score and observation hashes; deterministic events, duplicate handling and interrupted playback; no private task or oracle leakage into evaluation |
+| 3 — Shared-code consolidation | Map root/adaptive ownership and extract one proven common component | Dependency/import and protocol comparison; both suites pass, cache identities and native manifests reviewed, existing quickstarts preserved |
+| 4 — Growth and reliability | Measure the public native memory/save budget, then close a selected failure or capacity gap | Explicit bounds, migration/recovery tests and exact-ROM evidence before admitting broader content |
+| 5 — Device qualification | A supported RG34XX transport/frontend and an isolated physical-device run | Controls, ordinary saves, suspend/recovery, latency and power evidence from the actual device |
 
-Cooperation, teaching and future Trainer/Breeder specializations should deepen
-shared knowledge and lineage stories. Ownership authentication, transfers and
-offline reconciliation need their own contracts before a shared economy.
-No timeline, financial return or unlimited lifetime storage is promised.
+For the playable slice, preserve the original V14 default and existing companions.
+Use the already implemented quest machinery rather than introducing another
+coordinator. Obtain human comprehension and pacing feedback before promotion.
+The root furniture bundle and adaptive native bundle have separate provenance;
+combining them needs a reviewed integration and new native evidence.
+
+For Gym, start with [the replay contract](gym-integration.md#first-deliverable),
+then add a longitudinal care panel and finally live public runs. Patient identity,
+chart history, session boundaries and deadlines remain Gym-owned. Human practice,
+public oracle demonstrations and official evaluation need distinct modes.
+
+## Consolidation and capacity gates
+
+At export merge `6b59891`, 44 implementation paths are shared by the root and adaptive
+host/Lua trees: 24 are byte-identical and 20 differ. Identical bytes are a starting
+point for review, not proof that environment, imports, policy hashes or protocol
+contracts are interchangeable. Keep the two locks and native bundles separate
+until each migration has parity evidence. Historical evidence remains attached
+to its original source/build, even after a directory move.
+
+The pinned development candidate reported only 444 bytes of free EWRAM. Measure
+this public variant before adding resident state. Broader species, breeding,
+evolution, gifts, trades and eggs require lifecycle/storage contracts; never
+recycle accepted identities or remove owned companions to create capacity.
+Live authoring still needs bounded quality, cost and recovery qualification.
+Multiplayer, an economy and unlimited autonomous world renewal remain later work.

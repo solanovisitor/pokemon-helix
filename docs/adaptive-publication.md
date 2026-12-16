@@ -75,7 +75,8 @@ For setup and the complete adaptive test command, use
 [the adaptive README](../adaptive/README.md#reproduce-source-and-tests).
 CI checks the root demo, the adaptive suite against a public upstream clone,
 the two publication boundaries and the existing ARM64 container smoke.
-Local success is not a claim that a pending remote CI run has passed.
+The PR and post-merge runs both passed; the [verification index](verification.md#current-public-status)
+records the exact merged commit and CI link. These checks do not add gameplay acceptance.
 
 A fresh clone of publication commit `725ff5e` also passed all source inventories,
 the root demo and network-denied agent smoke. Native bootstrap fetched the public
